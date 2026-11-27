@@ -1,0 +1,162 @@
+{
+  "topic": "Machine learning project",
+  "platform": "X / Twitter",
+  "tone": "Short and catchy",
+  "output_type": "Post",
+  "facts": "",
+  "model": "gemma3:4b",
+  "timestamp": "2026-11-25T06:25:37",
+  "plan": [
+    "Understand the topic, audience and goal",
+    "Recall previous work from memory",
+    "Generate 5 content angles for X / Twitter",
+    "Select the best angle",
+    "Write the caption and hook",
+    "Generate hashtags",
+    "Review the output and improve it if needed",
+    "Save the final result to a file",
+    "Update memory"
+  ],
+  "audience": "Machine learning engineers and enthusiasts",
+  "goal": "Generate interest in a new machine learning project",
+  "key_points": [
+    "We’ve built a machine learning project.",
+    "It’s focused on [Project Area - *User to fill in*].",
+    "Check out the progress on [Platform - *User to fill in*]."
+  ],
+  "angles": [
+    {
+      "title": "Model Drift Alert",
+      "description": "We trained our ML model, and it started predicting completely wrong things after a week."
+    },
+    {
+      "title": "Data Cleaning Nightmares",
+      "description": "Sharing the most frustrating data cleaning task we tackled on this project."
+    },
+    {
+      "title": "Feature Engineering Fails",
+      "description": "A surprising feature that *didn't* improve our model’s accuracy."
+    },
+    {
+      "title": "The Overfit Trap",
+      "description": "We almost lost everything by ignoring the warning signs of overfitting."
+    },
+    {
+      "title": "Hyperparameter Hunting",
+      "description": "A quick look at the biggest headache when tuning our model’s hyperparameters."
+    }
+  ],
+  "content_idea": {
+    "title": "Model Drift Alert",
+    "description": "We trained our ML model, and it started predicting completely wrong things after a week."
+  },
+  "hook": "Our ML model went rogue.",
+  "caption": "Our ML model went rogue. We trained it on [Project Area] and within a week, it started predicting… well, nothing useful. Check out the progress on [Platform].",
+  "hashtags": [
+    "#MachineLearning",
+    "#ModelDrift"
+  ],
+  "revised": true,
+  "caption_before_revision": "We’ve built a machine learning project focused on [Project Area]. It started predicting completely wrong things – a classic model drift alert! Check out the progress on [Platform].",
+  "review": {
+    "hook_strong": false,
+    "clear": true,
+    "tone_suitable": true,
+    "hashtags_relevant": true,
+    "platform_ready": false,
+    "comments": "The hook is a bit dramatic and vague. While the 'rogue model' angle is attention-grabbing, it needs more context. Specifying *what* the model was predicting would be more engaging.",
+    "suggestions": [
+      "Add a brief example of the incorrect predictions.",
+      "Clearly state the project area – e.g., ‘Our ML model for predicting customer churn’.",
+      "Link directly to the [Platform] page instead of just mentioning it."
+    ],
+    "llm_review_parsed": true,
+    "checks": [
+      {
+        "name": "Caption within 280 characters",
+        "passed": true,
+        "note": "158 characters",
+        "blocking": true
+      },
+      {
+        "name": "Hook between 3 and 25 words",
+        "passed": true,
+        "note": "5 words",
+        "blocking": true
+      },
+      {
+        "name": "No leftover [placeholders]",
+        "passed": false,
+        "note": "found a [..] or <..> placeholder",
+        "blocking": true
+      },
+      {
+        "name": "1 to 2 hashtags",
+        "passed": true,
+        "note": "2 hashtags",
+        "blocking": false
+      }
+    ],
+    "needs_revision": true,
+    "revision_reasons": "No leftover [placeholders] failed (found a [..] or <..> placeholder); the hook is not strong or specific enough"
+  },
+  "saved_files": {
+    "post": "outputs/generated_posts/machine_learning_project_x_twitter_post_20261125_062953.md",
+    "result_md": "outputs/saved_results/machine_learning_project_x_twitter_20261125_062953.md",
+    "result_json": "outputs/saved_results/machine_learning_project_x_twitter_20261125_062953.json"
+  },
+  "saved_file": "outputs/generated_posts/machine_learning_project_x_twitter_post_20261125_062953.md",
+  "tool_calls": [
+    {
+      "tool": "Memory Tool (recall)",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Goal Analyzer",
+      "seconds": 85.5,
+      "ok": true
+    },
+    {
+      "tool": "Trend Idea Generator",
+      "seconds": 65.4,
+      "ok": true
+    },
+    {
+      "tool": "Angle Selector",
+      "seconds": 26.3,
+      "ok": true
+    },
+    {
+      "tool": "Caption Writer",
+      "seconds": 76.7,
+      "ok": true
+    },
+    {
+      "tool": "Hashtag Generator",
+      "seconds": 23.0,
+      "ok": true
+    },
+    {
+      "tool": "Content Reviewer",
+      "seconds": 81.9,
+      "ok": true
+    },
+    {
+      "tool": "Caption Writer (revision)",
+      "seconds": 75.1,
+      "ok": true
+    },
+    {
+      "tool": "File Saver",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Memory Tool (store)",
+      "seconds": 0.0,
+      "ok": true
+    }
+  ],
+  "elapsed_seconds": 433.9
+}

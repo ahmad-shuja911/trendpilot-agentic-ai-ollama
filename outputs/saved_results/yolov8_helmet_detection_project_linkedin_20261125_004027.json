@@ -1,0 +1,184 @@
+{
+  "topic": "YOLOv8 helmet detection project",
+  "platform": "LinkedIn",
+  "tone": "Professional but exciting",
+  "output_type": "Post + Reel script",
+  "facts": "Dataset of 152 images, 3 classes (helmet, no-helmet, person). Test set of 16 images, mAP@0.5 of 0.735. Found and fixed mixed polygon and box labels, then retrained.",
+  "model": "gemma3:4b",
+  "timestamp": "2026-11-25T00:31:06",
+  "plan": [
+    "Understand the topic, audience and goal",
+    "Recall previous work from memory",
+    "Generate 5 content angles for LinkedIn",
+    "Select the best angle",
+    "Write the caption and hook",
+    "Generate hashtags",
+    "Write a short video script",
+    "Generate a title and thumbnail text",
+    "Review the output and improve it if needed",
+    "Save the final result to a file",
+    "Update memory"
+  ],
+  "audience": "Data scientists, computer vision engineers, and safety tech professionals.",
+  "goal": "Generate interest in the YOLOv8 helmet detection project and its performance.",
+  "key_points": [
+    "We’ve developed a helmet detection project using YOLOv8.",
+    "The project utilizes a dataset of 152 images with three classes: helmet, no-helmet, and person.",
+    "Testing achieved a mean Average Precision (mAP) of 0.735 at IoU=0.5 on the 16-image test set.",
+    "We addressed and corrected mixed polygon and box label issues within the dataset, followed by retraining the model."
+  ],
+  "angles": [
+    {
+      "title": "Labeling Nightmares",
+      "description": "We tackled a surprising issue with our YOLOv8 helmet detection dataset: mixed polygon and box labels nearly derailed the project."
+    },
+    {
+      "title": "Before & After",
+      "description": "See the significant improvement in helmet detection accuracy after retraining with carefully corrected labels, achieving a mAP@0.5 of 0.735."
+    },
+    {
+      "title": "A Peek Behind the Scenes",
+      "description": "Our team spent considerable time refining the training data – a crucial step in achieving strong performance."
+    },
+    {
+      "title": "Myth Busting",
+      "description": "High mAP scores don't always mean perfect results; careful data curation is key to robust computer vision models."
+    },
+    {
+      "title": "Performance Spotlight",
+      "description": "The YOLOv8 helmet detection project demonstrates a mAP@0.5 of 0.735 using a dataset of 152 images."
+    }
+  ],
+  "content_idea": {
+    "title": "Before & After",
+    "description": "See the significant improvement in helmet detection accuracy after retraining with carefully corrected labels, achieving a mAP@0.5 of 0.735."
+  },
+  "hook": "Seeing is believing – helmet detection just got a major upgrade.",
+  "caption": "Seeing is believing – helmet detection just got a major upgrade.\n\nWe’ve successfully developed a YOLOv8 project focused on helmet detection. \n\nThe project leverages a dataset of 152 images, meticulously categorized into three classes: helmet, no-helmet, and person.\n\nOur initial testing yielded a mean Average Precision (mAP) of 0.735 at IoU=0.5 on a 16-image test set. \n\nWe identified and rectified inconsistencies in the dataset – specifically, mixed polygon and box label issues.\n\nThis led to a significant retraining of the model.\n\nThe improved accuracy demonstrates the importance of data quality in computer vision applications. \n\nAre you exploring similar projects involving object detection and safety technologies?",
+  "hashtags": [
+    "#YOLOv8",
+    "#HelmetDetection",
+    "#ComputerVision",
+    "#AI"
+  ],
+  "reel_script": "HOOK: “Helmet detection – it’s more complex than you think.”\n\nSCENE 1 (0-5s)\nVisual: Close-up shot of a blurry image of a person on a bicycle, with a partially obscured helmet.\nVoiceover: “Initial YOLOv8 models struggled to reliably identify helmets in this data.”\n\nSCENE 2 (5-12s)\nVisual: Split screen – left side shows the blurry original image, right side shows the same image with a clear, accurate helmet detection.\nVoiceover: “We tackled this by meticulously reviewing our 152-image dataset. We found and corrected mixed polygon and box labels.”\n\nSCENE 3 (12-20s)\nVisual: A graphic showing the dataset composition – 3 classes (helmet, no-helmet, person) with a breakdown of image numbers.\nVoiceover: “Our dataset contained 152 images, categorized into three classes: helmet, no-helmet, and person.”\n\nSCENE 4 (20-28s)\nVisual: Display of the mAP@0.5 score of 0.735.\nVoiceover: “Retraining with these corrections resulted in a significant improvement. We achieved a mAP@0.5 of 0.735 on our test set of 16 images.”\n\nSCENE 5 (28-35s)\nVisual: A person wearing a helmet, looking confidently forward.\nVoiceover: “Precise helmet detection is crucial for safety technology development.”\n\nSCENE 6 (35-45s)\nVisual: Screen displaying LinkedIn profile and a link to a relevant article or repository.\nVoiceover: “Want to learn more about improving object detection accuracy? Connect with us and explore our work.”",
+  "script_words": 94,
+  "script_word_limit": 117,
+  "script_seconds": 45,
+  "title": "YOLOv8 Helmet Detection: 73.5% Accuracy Achieved!",
+  "thumbnail_text": "Retrained Model - Huge Gains",
+  "revised": false,
+  "review": {
+    "hook_strong": true,
+    "clear": true,
+    "tone_suitable": true,
+    "hashtags_relevant": true,
+    "platform_ready": true,
+    "comments": "The content is well-structured and clearly explains the project's development. The video script effectively visualizes the process and highlights the importance of data quality.",
+    "suggestions": [
+      "Consider adding a call to action beyond just asking if people are exploring similar projects – perhaps inviting questions or offering a demo.",
+      "The video script could benefit from a brief explanation of what YOLOv8 is for those unfamiliar with the technology.",
+      "Adding a timestamp for each scene in the video description would improve accessibility."
+    ],
+    "llm_review_parsed": true,
+    "checks": [
+      {
+        "name": "Caption within 1300 characters",
+        "passed": true,
+        "note": "723 characters",
+        "blocking": true
+      },
+      {
+        "name": "Hook between 3 and 25 words",
+        "passed": true,
+        "note": "11 words",
+        "blocking": true
+      },
+      {
+        "name": "No leftover [placeholders]",
+        "passed": true,
+        "note": "ok",
+        "blocking": true
+      },
+      {
+        "name": "3 to 5 hashtags",
+        "passed": true,
+        "note": "4 hashtags",
+        "blocking": false
+      },
+      {
+        "name": "Voiceover fits 45 seconds",
+        "passed": true,
+        "note": "94 spoken words (limit 117)",
+        "blocking": false
+      }
+    ],
+    "needs_revision": false,
+    "revision_reasons": ""
+  },
+  "saved_files": {
+    "post": "outputs/generated_posts/yolov8_helmet_detection_project_linkedin_post_20261125_004027.md",
+    "script": "outputs/generated_scripts/yolov8_helmet_detection_project_linkedin_script_20261125_004027.md",
+    "result_md": "outputs/saved_results/yolov8_helmet_detection_project_linkedin_20261125_004027.md",
+    "result_json": "outputs/saved_results/yolov8_helmet_detection_project_linkedin_20261125_004027.json"
+  },
+  "saved_file": "outputs/generated_posts/yolov8_helmet_detection_project_linkedin_post_20261125_004027.md",
+  "tool_calls": [
+    {
+      "tool": "Memory Tool (recall)",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Goal Analyzer",
+      "seconds": 106.8,
+      "ok": true
+    },
+    {
+      "tool": "Trend Idea Generator",
+      "seconds": 106.1,
+      "ok": true
+    },
+    {
+      "tool": "Angle Selector",
+      "seconds": 38.9,
+      "ok": true
+    },
+    {
+      "tool": "Caption Writer",
+      "seconds": 120.9,
+      "ok": true
+    },
+    {
+      "tool": "Hashtag Generator",
+      "seconds": 39.0,
+      "ok": true
+    },
+    {
+      "tool": "Reel Script Generator",
+      "seconds": 175.9,
+      "ok": true
+    },
+    {
+      "tool": "Title and Thumbnail Generator",
+      "seconds": 38.5,
+      "ok": true
+    },
+    {
+      "tool": "Content Reviewer",
+      "seconds": 186.4,
+      "ok": true
+    },
+    {
+      "tool": "File Saver",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Memory Tool (store)",
+      "seconds": 0.0,
+      "ok": true
+    }
+  ],
+  "elapsed_seconds": 812.5
+}

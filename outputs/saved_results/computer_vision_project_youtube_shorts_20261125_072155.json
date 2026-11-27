@@ -1,0 +1,139 @@
+{
+  "topic": "Computer vision project",
+  "platform": "YouTube Shorts",
+  "tone": "Exciting",
+  "output_type": "Reel script",
+  "facts": "",
+  "model": "gemma3:4b",
+  "timestamp": "2026-11-25T07:13:20",
+  "plan": [
+    "Understand the topic, audience and goal",
+    "Recall previous work from memory",
+    "Generate 5 content angles for YouTube Shorts",
+    "Select the best angle",
+    "Write a short video script",
+    "Generate a title and thumbnail text",
+    "Review the output and improve it if needed",
+    "Save the final result to a file",
+    "Update memory"
+  ],
+  "audience": "Computer vision enthusiasts and developers",
+  "goal": "Generate excitement about a computer vision project.",
+  "key_points": [
+    "We’ve built a system that automatically identifies objects in images.",
+    "It’s surprisingly accurate, and we’re constantly improving it.",
+    "We’re pushing the boundaries of what’s possible with computer vision."
+  ],
+  "angles": [
+    {
+      "title": "Unexpected Output",
+      "description": "Showing a computer vision model misidentifying a common object in a surprising way."
+    },
+    {
+      "title": "The Training Data Trap",
+      "description": "Demonstrating how a single, poorly labeled image drastically altered the model's behavior."
+    },
+    {
+      "title": "Real-Time Reveal",
+      "description": "Capturing a live demo of the project identifying objects in a scene with immediate, clear results."
+    },
+    {
+      "title": "The Weird Edge Case",
+      "description": "Presenting a specific, unusual scenario where the model's performance dramatically changed."
+    },
+    {
+      "title": "Debugging Breakthrough",
+      "description": "Sharing a short clip of a key insight discovered during the project's debugging process."
+    }
+  ],
+  "content_idea": {
+    "title": "The Training Data Trap",
+    "description": "Demonstrating how a single, poorly labeled image drastically altered the model's behavior."
+  },
+  "reel_script": "HOOK: “We built a computer vision model, and it completely lost it.”\n\nSCENE 1 (0-5s)\nVisual: Close-up of a computer screen showing a simple object detection model running – initially correctly identifying a cat.\nVoiceover: “We were training a model to recognize cats. It was going great.”\n\nSCENE 2 (5-12s)\nVisual: Zoom in on a single, slightly blurry image of a cat, but with a label mistakenly applied as “dog.”\nVoiceover: “Then, we added *this* single image to the training data. Just one.”\n\nSCENE 3 (12-20s)\nVisual: The model now consistently identifies *everything* as a dog – a shoe, a bicycle, a person.\nVoiceover: “Suddenly, it started classifying *everything* as a dog. Seriously, everything.”\n\nSCENE 4 (20-27s)\nVisual: Quick cuts showing the model misidentifying various objects – a close-up of a dog toy, then a person, then a traffic cone.\nVoiceover: “It highlights a critical issue: the quality of your training data is everything.”\n\nSCENE 5 (27-35s)\nVisual: The original cat image and the “dog” label are highlighted.\nVoiceover: “Even a tiny mistake can derail a complex AI. Double-check your labels!”\n\nSCENE 6 (35-45s)\nVisual: Screen displaying a link to a blog post titled \"The Training Data Trap\"\nVoiceover: “Want to learn more about avoiding this? Click the link in the caption.”",
+  "script_words": 73,
+  "script_word_limit": 117,
+  "script_seconds": 45,
+  "hook": "We built a computer vision model, and it completely lost it.",
+  "title": "Computer Vision Nightmare: One Bad Label Broke It",
+  "thumbnail_text": "Training Data Disaster Revealed!",
+  "revised": false,
+  "review": {
+    "hook_strong": true,
+    "clear": true,
+    "tone_suitable": true,
+    "hashtags_relevant": true,
+    "platform_ready": true,
+    "comments": "The hook is immediately engaging and the visual progression clearly demonstrates the model's failure. The pacing is good for a short video, but the ending abruptly cuts off. It needs a concluding statement.",
+    "suggestions": [
+      "Add a brief concluding sentence explaining the takeaway – e.g., ‘Even small data can drastically affect AI.’",
+      "Consider adding text overlay to highlight the ‘dog’ label during Scene 3 for emphasis.",
+      "Ensure the video is fully edited and the audio levels are consistent throughout."
+    ],
+    "llm_review_parsed": true,
+    "checks": [
+      {
+        "name": "Voiceover fits 45 seconds",
+        "passed": true,
+        "note": "73 spoken words (limit 117)",
+        "blocking": false
+      }
+    ],
+    "needs_revision": false,
+    "revision_reasons": ""
+  },
+  "saved_files": {
+    "script": "outputs/generated_scripts/computer_vision_project_youtube_shorts_script_20261125_072155.md",
+    "result_md": "outputs/saved_results/computer_vision_project_youtube_shorts_20261125_072155.md",
+    "result_json": "outputs/saved_results/computer_vision_project_youtube_shorts_20261125_072155.json"
+  },
+  "saved_file": "outputs/generated_scripts/computer_vision_project_youtube_shorts_script_20261125_072155.md",
+  "tool_calls": [
+    {
+      "tool": "Memory Tool (recall)",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Goal Analyzer",
+      "seconds": 460.9,
+      "ok": true
+    },
+    {
+      "tool": "Trend Idea Generator",
+      "seconds": 138.3,
+      "ok": true
+    },
+    {
+      "tool": "Angle Selector",
+      "seconds": 60.7,
+      "ok": true
+    },
+    {
+      "tool": "Reel Script Generator",
+      "seconds": 267.8,
+      "ok": true
+    },
+    {
+      "tool": "Title and Thumbnail Generator",
+      "seconds": 52.7,
+      "ok": true
+    },
+    {
+      "tool": "Content Reviewer",
+      "seconds": 194.7,
+      "ok": true
+    },
+    {
+      "tool": "File Saver",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Memory Tool (store)",
+      "seconds": 0.0,
+      "ok": true
+    }
+  ],
+  "elapsed_seconds": 1175.2
+}

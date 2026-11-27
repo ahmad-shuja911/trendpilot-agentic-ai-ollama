@@ -1,0 +1,203 @@
+{
+  "topic": "Computer vision project",
+  "platform": "YouTube Shorts",
+  "tone": "Exciting",
+  "output_type": "Reel script",
+  "facts": "",
+  "model": "gemma3:4b",
+  "timestamp": "2026-11-26T05:23:38",
+  "plan": [
+    "Understand the topic, audience and goal",
+    "Recall previous work from memory",
+    "Generate 5 content angles for YouTube Shorts",
+    "Select the best angle",
+    "Write a short video script",
+    "Generate a title and thumbnail text",
+    "Review the output and improve it if needed",
+    "Save the final result to a file",
+    "Update memory"
+  ],
+  "audience": "Tech enthusiasts and students interested in AI.",
+  "goal": "To generate excitement about the challenges of computer vision projects.",
+  "key_points": [
+    "We started with a cool idea: a computer vision model that could identify different types of fruit.",
+    "We fed it tons of pictures, but it started making some really weird mistakes.",
+    "It began confusing apples with oranges, and bananas with… well, everything!"
+  ],
+  "angles": [
+    {
+      "title": "The Label Lottery",
+      "description": "We spent weeks meticulously labeling images, only for the model to ignore everything."
+    },
+    {
+      "title": "The Feature Frenzy",
+      "description": "Discovering the overwhelming number of features a computer vision model can learn."
+    },
+    {
+      "title": "The Dataset Desert",
+      "description": "Showing the struggle of finding enough relevant data for our project."
+    },
+    {
+      "title": "The Confidence Chaos",
+      "description": "A quick demo of how a model can be surprisingly wrong, even when it seems confident."
+    },
+    {
+      "title": "The Iteration Inferno",
+      "description": "A chaotic time-lapse of our team trying to fix a constantly failing model."
+    }
+  ],
+  "content_idea": {
+    "title": "The Confidence Chaos",
+    "description": "A quick demo of how a model can be surprisingly wrong, even when it seems confident."
+  },
+  "notice": "No facts were provided, so any example or story in this text was written by the model. Replace it with your real details before posting.",
+  "reel_script": "HOOK: “We built a computer vision model, and it completely lost it.”\n\nSCENE 1 (0-5s)\nVisual: Close-up shot of a laptop screen displaying a photo of a red apple.\nVoiceover: “We wanted to build a system that could recognize fruit.”\n\nSCENE 2 (5-10s)\nVisual: The same laptop screen now shows the model rapidly processing a series of images of apples.\nVoiceover: “It was learning to analyze images, quickly and efficiently.”\n\nSCENE 3 (10-20s)\nVisual: The screen transitions through a fast montage of incorrect identifications: a bicycle is labeled as a bird, a potted plant is identified as a car, a brick wall is flagged as a beach.\nVoiceover: “We noticed something unexpected. The model started getting confused.”\n\nSCENE 4 (20-30s)\nVisual: The laptop screen displays a complex image of a textured rug. The model confidently outputs “rug.” The camera zooms in on the screen.\nVoiceover: “It was incredibly certain, even when the answer was obvious. This highlights how easily these systems can be tricked.”\n\nSCENE 5 (30-45s)\nVisual: The laptop screen displays the original apple photo again. The model now correctly identifies it.\nVoiceover: “These systems are powerful, but they’re not perfect. If you’re interested in learning more about computer vision, check out our channel.”",
+  "script_words": 70,
+  "script_word_limit": 117,
+  "script_seconds": 45,
+  "hook": "We built a computer vision model, and it completely lost it.",
+  "title": "Computer Vision: When Confidence is a Lie",
+  "thumbnail_text": "Seeing Isn't Believing!",
+  "revised": true,
+  "revised_parts": [
+    "script"
+  ],
+  "review": {
+    "hook_strong": false,
+    "clear": true,
+    "tone_suitable": false,
+    "hashtags_relevant": true,
+    "platform_ready": true,
+    "comments": "The hook is weak and doesn’t immediately grab attention. The escalation of the model’s errors feels slow and lacks a clear comedic payoff. Consider a more immediate and surprising visual or voiceover to build intrigue.",
+    "suggestions": [
+      "Start with a more shocking initial misidentification to immediately engage viewers.",
+      "Speed up the transitions between the correct and incorrect identifications to heighten the sense of confusion.",
+      "Add a brief, dryly humorous voiceover reaction to the model’s errors."
+    ],
+    "llm_review_parsed": true,
+    "checks": [
+      {
+        "name": "Voiceover fits 45 seconds",
+        "passed": true,
+        "note": "70 spoken words (limit 117)",
+        "blocking": false,
+        "field": "script"
+      },
+      {
+        "name": "Script has 4 to 5 scenes",
+        "passed": true,
+        "note": "5 scenes",
+        "blocking": true,
+        "field": "script"
+      },
+      {
+        "name": "No [placeholders] in the caption",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "Numbers and metrics match the facts (caption)",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "No [placeholders] in the script",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "script"
+      },
+      {
+        "name": "Numbers and metrics match the facts (script)",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "script"
+      },
+      {
+        "name": "No [placeholders] in the title",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "title"
+      },
+      {
+        "name": "Numbers and metrics match the facts (title)",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "title"
+      }
+    ],
+    "failing": {
+      "script": [
+        "the tone does not match the requested 'Exciting' tone"
+      ]
+    },
+    "needs_revision": true,
+    "revision_reasons": "the tone does not match the requested 'Exciting' tone"
+  },
+  "saved_files": {
+    "script": "outputs/generated_scripts/computer_vision_project_youtube_shorts_script_20261126_052744.md",
+    "result_md": "outputs/saved_results/computer_vision_project_youtube_shorts_20261126_052744.md",
+    "result_json": "outputs/saved_results/computer_vision_project_youtube_shorts_20261126_052744.json"
+  },
+  "saved_file": "outputs/generated_scripts/computer_vision_project_youtube_shorts_script_20261126_052744.md",
+  "tool_calls": [
+    {
+      "tool": "Memory Tool (recall)",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Goal Analyzer",
+      "seconds": 23.5,
+      "ok": true
+    },
+    {
+      "tool": "Trend Idea Generator",
+      "seconds": 28.9,
+      "ok": true
+    },
+    {
+      "tool": "Angle Selector",
+      "seconds": 13.3,
+      "ok": true
+    },
+    {
+      "tool": "Reel Script Generator",
+      "seconds": 71.8,
+      "ok": true
+    },
+    {
+      "tool": "Title and Thumbnail Generator",
+      "seconds": 15.9,
+      "ok": true
+    },
+    {
+      "tool": "Content Reviewer",
+      "seconds": 55.3,
+      "ok": true
+    },
+    {
+      "tool": "Reel Script Generator (revision)",
+      "seconds": 102.7,
+      "ok": true
+    },
+    {
+      "tool": "File Saver",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Memory Tool (store)",
+      "seconds": 0.0,
+      "ok": true
+    }
+  ],
+  "elapsed_seconds": 311.3
+}

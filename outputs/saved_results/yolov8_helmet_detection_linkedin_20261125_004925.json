@@ -1,0 +1,158 @@
+{
+  "topic": "YOLOv8 helmet detection",
+  "platform": "LinkedIn",
+  "tone": "Professional",
+  "output_type": "Post",
+  "facts": "152 images, 3 classes (helmet, no-helmet, person), 0.735 mAP@0.5 on the test set",
+  "model": "gemma3:4b",
+  "timestamp": "2026-11-25T00:46:06",
+  "plan": [
+    "Understand the topic, audience and goal",
+    "Recall previous work from memory",
+    "Generate 5 content angles for LinkedIn",
+    "Select the best angle",
+    "Write the caption and hook",
+    "Generate hashtags",
+    "Review the output and improve it if needed",
+    "Save the final result to a file",
+    "Update memory"
+  ],
+  "audience": "Computer vision engineers and researchers",
+  "goal": "Demonstrate the performance of the YOLOv8 helmet detection model.",
+  "key_points": [
+    "We’ve developed a YOLOv8 model for detecting helmets in images.",
+    "The model was trained on 152 images with three classes: helmet, no-helmet, and person.",
+    "On the test set, the model achieved a mean Average Precision (mAP) of 0.735 at IoU=0.5."
+  ],
+  "angles": [
+    {
+      "title": "Unexpected Accuracy",
+      "description": "We achieved 0.735 mAP@0.5 on the test set using YOLOv8 for helmet detection."
+    },
+    {
+      "title": "The Data Challenge",
+      "description": "Our 152 image dataset highlighted the importance of class balance during YOLOv8 training."
+    },
+    {
+      "title": "Behind the Scenes",
+      "description": "Iteration - We reduced false positives by focusing on fine-tuning the confidence threshold."
+    },
+    {
+      "title": "Myth Busting",
+      "description": "YOLOv8’s Speed - We demonstrate YOLOv8’s performance with real-time helmet detection capabilities."
+    },
+    {
+      "title": "A Subtle Shift",
+      "description": "Adjusting the IoU threshold significantly improved the mAP@0.5 score to 0.735."
+    }
+  ],
+  "content_idea": {
+    "title": "The Data Challenge",
+    "description": "Our 152 image dataset highlighted the importance of class balance during YOLOv8 training."
+  },
+  "hook": "Seeing is believing – helmet detection just got a major upgrade.",
+  "caption": "Seeing is believing – helmet detection just got a major upgrade.\n\nWe’ve developed a YOLOv8 model for detecting helmets in images.\n\nOur work focused on addressing a critical data challenge. \n\nWe trained the model on a dataset of 152 images, carefully categorized into three classes: helmet, no-helmet, and person.\n\nMaintaining class balance was essential for optimal performance.\n\n\n\nOn the test set, the model achieved a mean Average Precision (mAP) of 0.735 at IoU=0.5.\n\nThis represents a significant step forward in automated helmet detection.\n\n\n\nWhat are your thoughts on the importance of balanced datasets in computer vision projects?",
+  "hashtags": [
+    "#YOLOv8",
+    "#HelmetDetection",
+    "#ComputerVision",
+    "#AI"
+  ],
+  "revised": false,
+  "review": {
+    "hook_strong": true,
+    "clear": true,
+    "tone_suitable": true,
+    "hashtags_relevant": true,
+    "platform_ready": true,
+    "comments": "The post clearly explains the project and its results. However, it could benefit from a slightly more engaging call to action beyond just asking for opinions.",
+    "suggestions": [
+      "Consider adding a brief visual element (screenshot of the model in action or a diagram of the dataset).",
+      "Instead of a general question, pose a specific question related to the dataset's impact – e.g., ‘What are the biggest challenges you’ve faced when creating balanced datasets for object detection?’",
+      "Mention the potential applications of this helmet detection model briefly (e.g., safety monitoring, autonomous vehicles)."
+    ],
+    "llm_review_parsed": true,
+    "checks": [
+      {
+        "name": "Caption within 1300 characters",
+        "passed": true,
+        "note": "638 characters",
+        "blocking": true
+      },
+      {
+        "name": "Hook between 3 and 25 words",
+        "passed": true,
+        "note": "11 words",
+        "blocking": true
+      },
+      {
+        "name": "No leftover [placeholders]",
+        "passed": true,
+        "note": "ok",
+        "blocking": true
+      },
+      {
+        "name": "3 to 5 hashtags",
+        "passed": true,
+        "note": "4 hashtags",
+        "blocking": false
+      }
+    ],
+    "needs_revision": false,
+    "revision_reasons": ""
+  },
+  "saved_files": {
+    "post": "outputs/generated_posts/yolov8_helmet_detection_linkedin_post_20261125_004925.md",
+    "result_md": "outputs/saved_results/yolov8_helmet_detection_linkedin_20261125_004925.md",
+    "result_json": "outputs/saved_results/yolov8_helmet_detection_linkedin_20261125_004925.json"
+  },
+  "saved_file": "outputs/generated_posts/yolov8_helmet_detection_linkedin_post_20261125_004925.md",
+  "tool_calls": [
+    {
+      "tool": "Memory Tool (recall)",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Goal Analyzer",
+      "seconds": 79.1,
+      "ok": true
+    },
+    {
+      "tool": "Trend Idea Generator",
+      "seconds": 101.7,
+      "ok": true
+    },
+    {
+      "tool": "Angle Selector",
+      "seconds": 42.6,
+      "ok": true
+    },
+    {
+      "tool": "Caption Writer",
+      "seconds": 84.1,
+      "ok": true
+    },
+    {
+      "tool": "Hashtag Generator",
+      "seconds": 29.8,
+      "ok": true
+    },
+    {
+      "tool": "Content Reviewer",
+      "seconds": 85.8,
+      "ok": true
+    },
+    {
+      "tool": "File Saver",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Memory Tool (store)",
+      "seconds": 0.0,
+      "ok": true
+    }
+  ],
+  "elapsed_seconds": 423.2
+}

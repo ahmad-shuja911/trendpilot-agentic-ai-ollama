@@ -1,0 +1,139 @@
+{
+  "topic": "Model failed in production",
+  "platform": "Instagram Reels",
+  "tone": "Meme style",
+  "output_type": "Reel script",
+  "facts": "",
+  "model": "gemma3:4b",
+  "timestamp": "2026-11-25T06:44:19",
+  "plan": [
+    "Understand the topic, audience and goal",
+    "Recall previous work from memory",
+    "Generate 5 content angles for Instagram Reels",
+    "Select the best angle",
+    "Write a short video script",
+    "Generate a title and thumbnail text",
+    "Review the output and improve it if needed",
+    "Save the final result to a file",
+    "Update memory"
+  ],
+  "audience": "Tech-savvy individuals and beginners.",
+  "goal": "Generate engagement and amusement around a relatable technical frustration.",
+  "key_points": [
+    "Visual: A screen recording of a model failing dramatically in a simulation.",
+    "Audio: Use a trending, slightly chaotic sound effect.",
+    "Text Overlay: “Me trying to make this model work.”"
+  ],
+  "angles": [
+    {
+      "title": "Coding Catastrophe",
+      "description": "A model’s code explodes on screen, revealing a simple syntax error."
+    },
+    {
+      "title": "Build Failure",
+      "description": "A model excitedly shows off a complex project, then abruptly stops, facepalming."
+    },
+    {
+      "title": "Debugging Disaster",
+      "description": "A model meticulously follows steps, only to trigger a bizarre, unexpected crash."
+    },
+    {
+      "title": "Logic Loop",
+      "description": "A model gets stuck in an infinite loop while testing a simple function."
+    },
+    {
+      "title": "Unexpected Input",
+      "description": "A model’s model reacts violently to an innocent user input."
+    }
+  ],
+  "content_idea": {
+    "title": "Debugging Disaster",
+    "description": "A model meticulously follows steps, only to trigger a bizarre, unexpected crash."
+  },
+  "reel_script": "HOOK: “I just spent three hours debugging a model… and it did *this*.”\n\nSCENE 1 (0-5s)\nVisual: Close-up shot of a hand meticulously typing code into a laptop. Calm, focused expression.\nVoiceover: “Okay, so I’m running my model. Step by step. Everything’s going perfectly.”\n\nSCENE 2 (5-10s)\nVisual: The laptop screen suddenly glitches, displaying a random image of a fluffy kitten.\nVoiceover: “I’ve checked my variables, my logic… nothing seems wrong.”\n\nSCENE 3 (10-15s)\nVisual: The kitten image rapidly zooms and rotates on the screen, accompanied by a distorted sound effect.\nVoiceover: “Then the model just… exploded. Literally.”\n\nSCENE 4 (15-20s)\nVisual: Quick cuts of the laptop displaying error messages, then a freeze frame of the kitten image dominating the screen.\nVoiceover: “It’s like my code hates me. Or maybe the kitten just wanted attention.”\n\nSCENE 5 (20-30s)\nVisual: The presenter looks directly at the camera with a bewildered expression.\nVoiceover: “Debugging is hard. Share your weird model crashes in the comments! Let’s see who else has a glitchy friend.”",
+  "script_words": 64,
+  "script_word_limit": 78,
+  "script_seconds": 30,
+  "hook": "I just spent three hours debugging a model… and it did *this*.",
+  "title": "My Model Followed Instructions... Then Exploded",
+  "thumbnail_text": "Debugging Gone Wrong",
+  "revised": false,
+  "review": {
+    "hook_strong": true,
+    "clear": true,
+    "tone_suitable": true,
+    "hashtags_relevant": true,
+    "platform_ready": true,
+    "comments": "The Reel effectively captures the frustration of debugging. The kitten imagery is a strong visual element, but the ending feels slightly abrupt. Consider adding a concluding thought or question.",
+    "suggestions": [
+      "Add a brief explanation of what the model does.",
+      "Experiment with a slightly longer, more impactful final shot.",
+      "Include a call to action, like ‘Have you experienced this?’"
+    ],
+    "llm_review_parsed": true,
+    "checks": [
+      {
+        "name": "Voiceover fits 30 seconds",
+        "passed": true,
+        "note": "64 spoken words (limit 78)",
+        "blocking": false
+      }
+    ],
+    "needs_revision": false,
+    "revision_reasons": ""
+  },
+  "saved_files": {
+    "script": "outputs/generated_scripts/model_failed_in_production_instagram_reels_script_20261125_065224.md",
+    "result_md": "outputs/saved_results/model_failed_in_production_instagram_reels_20261125_065224.md",
+    "result_json": "outputs/saved_results/model_failed_in_production_instagram_reels_20261125_065224.json"
+  },
+  "saved_file": "outputs/generated_scripts/model_failed_in_production_instagram_reels_script_20261125_065224.md",
+  "tool_calls": [
+    {
+      "tool": "Memory Tool (recall)",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Goal Analyzer",
+      "seconds": 92.5,
+      "ok": true
+    },
+    {
+      "tool": "Trend Idea Generator",
+      "seconds": 133.6,
+      "ok": true
+    },
+    {
+      "tool": "Angle Selector",
+      "seconds": 63.7,
+      "ok": true
+    },
+    {
+      "tool": "Reel Script Generator",
+      "seconds": 239.2,
+      "ok": true
+    },
+    {
+      "tool": "Title and Thumbnail Generator",
+      "seconds": 51.6,
+      "ok": true
+    },
+    {
+      "tool": "Content Reviewer",
+      "seconds": 194.6,
+      "ok": true
+    },
+    {
+      "tool": "File Saver",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Memory Tool (store)",
+      "seconds": 0.0,
+      "ok": true
+    }
+  ],
+  "elapsed_seconds": 775.2
+}

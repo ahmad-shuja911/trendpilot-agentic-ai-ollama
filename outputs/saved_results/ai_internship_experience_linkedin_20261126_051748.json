@@ -1,0 +1,181 @@
+{
+  "topic": "AI internship experience",
+  "platform": "LinkedIn",
+  "tone": "Motivational",
+  "output_type": "Post",
+  "facts": "",
+  "model": "gemma3:4b",
+  "timestamp": "2026-11-26T05:14:42",
+  "plan": [
+    "Understand the topic, audience and goal",
+    "Recall previous work from memory",
+    "Generate 5 content angles for LinkedIn",
+    "Select the best angle",
+    "Write the caption and hook",
+    "Generate hashtags",
+    "Review the output and improve it if needed",
+    "Save the final result to a file",
+    "Update memory"
+  ],
+  "audience": "Aspiring AI students and early-career professionals",
+  "goal": "To inspire individuals considering an AI internship.",
+  "key_points": [
+    "This internship has pushed me to explore the practical application of theoretical knowledge.",
+    "I’m learning how to collaborate within a dynamic, real-world team environment.",
+    "The challenges I’m facing are helping me develop resilience and problem-solving skills."
+  ],
+  "angles": [
+    {
+      "title": "The Silent Struggle",
+      "description": "Share a personal story about feeling overwhelmed during your first week, highlighting the importance of asking for help."
+    },
+    {
+      "title": "My Biggest Mistake",
+      "description": "Describe a specific error you made during your internship and what you learned from fixing it."
+    },
+    {
+      "title": "Beyond the Code",
+      "description": "Detail a surprising non-technical skill you developed through your AI internship experience."
+    },
+    {
+      "title": "The Myth of Instant Mastery",
+      "description": "Explain a common assumption about AI learning that proved untrue during your internship."
+    },
+    {
+      "title": "My \"Aha!\" Moment",
+      "description": "Describe a specific moment of realization that significantly shifted your understanding of AI development."
+    }
+  ],
+  "content_idea": {
+    "title": "The Myth of Instant Mastery",
+    "description": "Explain a common assumption about AI learning that proved untrue during your internship."
+  },
+  "notice": "No facts were provided, so any example or story in this text was written by the model. Replace it with your real details before posting.",
+  "hook": "Forget everything you thought you knew about AI speed.",
+  "caption": "Forget everything you thought you knew about AI speed.\n\nThe AI world often presents a picture of instant mastery.\n\nIt’s a powerful illusion.\n\nThis internship has pushed me to connect what I’ve learned in theory with the messy reality of building AI systems.\n\nI’m learning to collaborate with a team – a group tackling incredibly complex problems in a fast-paced environment.\n\nThe challenges we’re facing aren’t easy, but they're teaching me the importance of persistence.\n\nIf you’ve ever felt frustrated when a project doesn’t go as planned, remember this: setbacks are valuable lessons in disguise.\n\nWhat’s one thing you’ve learned recently that shifted your perspective?",
+  "hashtags": [
+    "#AI",
+    "#ArtificialIntelligence",
+    "#Internship",
+    "#MachineLearning",
+    "#CareerDevelopment"
+  ],
+  "revised": true,
+  "revised_parts": [
+    "caption"
+  ],
+  "caption_before_revision": "The AI learning curve is a straight line.\n\nThe AI world often makes it seem like mastery arrives instantly.\n\nThat’s simply not true.\n\nThis internship has been a powerful reminder to ground my theoretical knowledge in practical application.\n\nI’m constantly learning how to work alongside a team – a dynamic group tackling real challenges.\n\nThe roadblocks we're encountering aren't frustrating me; they’re building resilience and sharpening my problem-solving skills.\n\nIf you’ve ever felt overwhelmed when tackling a new concept, remember this: sometimes, the biggest breakthroughs come from the struggle itself.\n\nWhat’s one thing you’ve learned recently that challenged your initial assumptions?",
+  "review": {
+    "hook_strong": false,
+    "clear": true,
+    "tone_suitable": true,
+    "hashtags_relevant": true,
+    "platform_ready": true,
+    "comments": "The hook is a bit simplistic and doesn't immediately grab attention. While the content is clear, it leans towards a generic motivational tone. Consider adding a specific detail or a slightly more engaging question to the caption.",
+    "suggestions": [
+      "Revise the hook to be more compelling – perhaps ‘AI learning isn’t linear, and that’s okay.’",
+      "Add a brief anecdote about a specific challenge you’re facing to make it more relatable.",
+      "Consider a slightly more provocative question, like ‘What’s the biggest AI misconception you’ve encountered?’"
+    ],
+    "llm_review_parsed": true,
+    "checks": [
+      {
+        "name": "Caption within 1300 characters",
+        "passed": true,
+        "note": "672 characters",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "Hook between 3 and 25 words",
+        "passed": true,
+        "note": "9 words",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "3 to 5 hashtags",
+        "passed": true,
+        "note": "5 hashtags",
+        "blocking": false,
+        "field": "caption"
+      },
+      {
+        "name": "No [placeholders] in the caption",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "Numbers and metrics match the facts (caption)",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "caption"
+      }
+    ],
+    "failing": {},
+    "needs_revision": false,
+    "revision_reasons": "the hook is not strong or specific enough"
+  },
+  "saved_files": {
+    "post": "outputs/generated_posts/ai_internship_experience_linkedin_post_20261126_051748.md",
+    "result_md": "outputs/saved_results/ai_internship_experience_linkedin_20261126_051748.md",
+    "result_json": "outputs/saved_results/ai_internship_experience_linkedin_20261126_051748.json"
+  },
+  "saved_file": "outputs/generated_posts/ai_internship_experience_linkedin_post_20261126_051748.md",
+  "tool_calls": [
+    {
+      "tool": "Memory Tool (recall)",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Goal Analyzer",
+      "seconds": 52.0,
+      "ok": true
+    },
+    {
+      "tool": "Trend Idea Generator",
+      "seconds": 37.9,
+      "ok": true
+    },
+    {
+      "tool": "Angle Selector",
+      "seconds": 13.7,
+      "ok": true
+    },
+    {
+      "tool": "Caption Writer",
+      "seconds": 54.6,
+      "ok": true
+    },
+    {
+      "tool": "Hashtag Generator",
+      "seconds": 15.8,
+      "ok": true
+    },
+    {
+      "tool": "Content Reviewer",
+      "seconds": 53.3,
+      "ok": true
+    },
+    {
+      "tool": "Caption Writer (revision)",
+      "seconds": 62.8,
+      "ok": true
+    },
+    {
+      "tool": "File Saver",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Memory Tool (store)",
+      "seconds": 0.0,
+      "ok": true
+    }
+  ],
+  "elapsed_seconds": 290.1
+}

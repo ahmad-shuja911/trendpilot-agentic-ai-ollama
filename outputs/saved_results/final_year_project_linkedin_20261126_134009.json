@@ -1,0 +1,184 @@
+{
+  "topic": "Final year project",
+  "platform": "LinkedIn",
+  "tone": "Professional",
+  "output_type": "Post",
+  "facts": "",
+  "model": "gemma3:4b",
+  "timestamp": "2026-11-26T13:36:16",
+  "plan": [
+    "Understand the topic, audience and goal",
+    "Recall previous work from memory",
+    "Generate 5 content angles for LinkedIn",
+    "Select the best angle",
+    "Write the caption and hook",
+    "Generate hashtags",
+    "Review the output and improve it if needed",
+    "Save the final result to a file",
+    "Update memory"
+  ],
+  "audience": "Final year engineering students and project supervisors.",
+  "goal": "To demonstrate the challenges encountered during a complex project and highlight the importance of problem-solving.",
+  "key_points": [
+    "We faced significant difficulties integrating multiple hardware components.",
+    "Initial design assumptions proved inaccurate, requiring a substantial revision.",
+    "Collaboration and iterative testing were crucial to overcoming these obstacles."
+  ],
+  "angles": [
+    {
+      "title": "Unexpected Complexity",
+      "description": "Exploring the inherent difficulties in scaling a large-scale engineering project."
+    },
+    {
+      "title": "The Value of Iteration",
+      "description": "Demonstrating how frequent revisions are crucial for achieving a functional design."
+    },
+    {
+      "title": "Communication Breakdown",
+      "description": "Highlighting the potential for misinterpretations and the need for clear documentation."
+    },
+    {
+      "title": "Resource Constraints",
+      "description": "Illustrating how limited access to specific tools or expertise can significantly impact progress."
+    },
+    {
+      "title": "The Importance of Testing",
+      "description": "Showcasing how rigorous testing reveals unexpected issues and reinforces design choices."
+    }
+  ],
+  "content_idea": {
+    "title": "Unexpected Complexity",
+    "description": "Exploring the inherent difficulties in scaling a large-scale engineering project."
+  },
+  "notice": "No facts were provided, so any example or story in this text was written by the model. Replace it with your real details before posting.",
+  "hook": "Complex projects always reveal hidden depths.",
+  "caption": "Complex projects always reveal hidden depths.\n\nScaling an engineering project is rarely simple.\n\nWe recently encountered significant challenges during the final stages of a large-scale project, and it highlighted a crucial aspect of complex engineering development.\n\nIntegrating multiple hardware components proved to be unexpectedly difficult.\n\nInitial design assumptions were quickly found to be inaccurate, necessitating a substantial revision of the core design.\n\nCollaboration and iterative testing were absolutely vital to overcoming these obstacles.\n\nImagine a scenario where a fundamental design element simply didn’t perform as expected.\n\nIt’s common to encounter unforeseen hurdles when working on projects of this magnitude – a situation that demands careful reassessment.\n\nIf you have ever faced a situation where a fundamental assumption needed to be re-evaluated, consider the importance of adaptable planning.\n\nThe process underscored the value of robust testing protocols and a willingness to adjust course.\n\nOpen communication between team members was essential for identifying and addressing these complications effectively.\n\nThese experiences reinforce the need for flexible design approaches and a continuous feedback loop.\n\nWhat are the biggest scaling challenges you've observed in your own work?",
+  "hashtags": [
+    "#EngineeringProjects",
+    "#FinalYearProject",
+    "#HardwareIntegration",
+    "#ProjectManagement"
+  ],
+  "revised": true,
+  "revised_parts": [
+    "caption"
+  ],
+  "caption_before_revision": "Scaling an engineering project is rarely simple.\n\nWe recently encountered significant challenges during the final stages of a large-scale project, and it highlighted a crucial aspect of complex engineering development.\n\nIntegrating multiple hardware components proved to be unexpectedly difficult.\n\nInitial design assumptions were quickly found to be inaccurate, necessitating a substantial revision of the core design.\n\nCollaboration and iterative testing were absolutely vital to overcoming these obstacles.\n\nIt’s common to encounter unforeseen hurdles when working on projects of this magnitude.\n\nIf you have ever faced a situation where a fundamental assumption needed to be re-evaluated, consider the importance of adaptable planning.\n\nThe process underscored the value of robust testing protocols and a willingness to adjust course.\n\nOpen communication between team members was essential for identifying and addressing these complications effectively.\n\nThese experiences reinforce the need for flexible design approaches and a continuous feedback loop.\n\nWhat are the biggest scaling challenges you've observed in your own work?",
+  "review": {
+    "hook_strong": false,
+    "clear": true,
+    "tone_suitable": true,
+    "hashtags_relevant": true,
+    "platform_ready": true,
+    "comments": "The caption is clear and describes a common challenge, but the hook is weak and doesn't immediately grab the reader's attention. The repetition of 'challenges' and 'importance' feels a little heavy.",
+    "suggestions": [
+      "Consider a more impactful opening sentence, perhaps focusing on the specific outcome or a surprising element of the problem.",
+      "Replace phrases like 'absolutely vital' and 'essential' with more concise language.",
+      "Add a brief, actionable takeaway for the reader at the end."
+    ],
+    "llm_review_parsed": true,
+    "checks": [
+      {
+        "name": "Caption within 1300 characters",
+        "passed": false,
+        "note": "1318 characters",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "Hook between 3 and 25 words",
+        "passed": true,
+        "note": "6 words",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "3 to 5 hashtags",
+        "passed": true,
+        "note": "4 hashtags",
+        "blocking": false,
+        "field": "caption"
+      },
+      {
+        "name": "No [placeholders] in the caption",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "Numbers and metrics match the facts (caption)",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "caption"
+      }
+    ],
+    "failing": {
+      "caption": [
+        "Caption within 1300 characters failed (1318 characters)"
+      ]
+    },
+    "needs_revision": true,
+    "revision_reasons": "the hook is not strong or specific enough"
+  },
+  "saved_files": {
+    "post": "outputs/generated_posts/final_year_project_linkedin_post_20261126_134009.md",
+    "result_md": "outputs/saved_results/final_year_project_linkedin_20261126_134009.md",
+    "result_json": "outputs/saved_results/final_year_project_linkedin_20261126_134009.json"
+  },
+  "saved_file": "outputs/generated_posts/final_year_project_linkedin_post_20261126_134009.md",
+  "tool_calls": [
+    {
+      "tool": "Memory Tool (recall)",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Goal Analyzer",
+      "seconds": 55.9,
+      "ok": true
+    },
+    {
+      "tool": "Trend Idea Generator",
+      "seconds": 45.4,
+      "ok": true
+    },
+    {
+      "tool": "Angle Selector",
+      "seconds": 18.1,
+      "ok": true
+    },
+    {
+      "tool": "Caption Writer",
+      "seconds": 77.2,
+      "ok": true
+    },
+    {
+      "tool": "Hashtag Generator",
+      "seconds": 14.5,
+      "ok": true
+    },
+    {
+      "tool": "Content Reviewer",
+      "seconds": 56.1,
+      "ok": true
+    },
+    {
+      "tool": "Caption Writer (revision)",
+      "seconds": 85.6,
+      "ok": true
+    },
+    {
+      "tool": "File Saver",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Memory Tool (store)",
+      "seconds": 0.0,
+      "ok": true
+    }
+  ],
+  "elapsed_seconds": 352.9
+}

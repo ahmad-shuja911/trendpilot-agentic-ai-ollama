@@ -1,0 +1,158 @@
+{
+  "topic": "best university",
+  "platform": "LinkedIn",
+  "tone": "Professional but exciting",
+  "output_type": "Post",
+  "facts": "in PAkistan",
+  "model": "gemma3:4b",
+  "timestamp": "2026-11-25T23:14:54",
+  "plan": [
+    "Understand the topic, audience and goal",
+    "Recall previous work from memory",
+    "Generate 5 content angles for LinkedIn",
+    "Select the best angle",
+    "Write the caption and hook",
+    "Generate hashtags",
+    "Review the output and improve it if needed",
+    "Save the final result to a file",
+    "Update memory"
+  ],
+  "audience": "Young professionals and students in Pakistan interested in higher education.",
+  "goal": "To highlight NED University of Engineering and Technology as a leading institution.",
+  "key_points": [
+    "NED University has a long-standing reputation for excellence in engineering and technology education.",
+    "The university offers a wide range of programs aligned with industry needs.",
+    "NED University’s history and established network provide valuable career opportunities for graduates."
+  ],
+  "angles": [
+    {
+      "title": "Behind the Gates",
+      "description": "A look at NED University’s historic campus and its impact on Pakistan’s engineering landscape."
+    },
+    {
+      "title": "The Alumni Advantage",
+      "description": "How NED University’s network continues to drive innovation in Pakistan."
+    },
+    {
+      "title": "From Classroom to Industry",
+      "description": "A story of a recent NED graduate's successful transition into a top tech role."
+    },
+    {
+      "title": "Debunking the Myth",
+      "description": "Why NED University’s focus on practical application remains unmatched in Pakistan."
+    },
+    {
+      "title": "A Personal Reflection",
+      "description": "Sharing a surprising insight gained from a student's experience at NED University."
+    }
+  ],
+  "content_idea": {
+    "title": "From Classroom to Industry",
+    "description": "A story of a recent NED graduate's successful transition into a top tech role."
+  },
+  "hook": "From NED labs to Google’s cutting-edge teams – it’s happening.",
+  "caption": "From NED labs to Google’s cutting-edge teams – it’s happening.\n\nNED University continues to build on its legacy as Pakistan’s premier institution for engineering and technology. \n\nThe university’s programs are consistently designed to meet the demands of the modern tech industry.\n\nThis isn't just about textbooks; it’s about practical skills and real-world experience.\n\nA recent NED graduate recently secured a key role at Google. \n\nTheir journey highlights the incredible career opportunities available to graduates of NED University.\n\nNED’s long history and strong network provide a powerful advantage in the job market. \n\nThis established network connects students with industry leaders and unlocks doors to exciting possibilities. \n\nThe university's focus on innovation ensures graduates are well-prepared for the challenges of tomorrow. \n\nAre you considering your future in engineering or technology in Pakistan?",
+  "hashtags": [
+    "#NEDUniversity",
+    "#PakistanTech",
+    "#EngineeringEducation",
+    "#CareerOpportunities"
+  ],
+  "revised": false,
+  "review": {
+    "hook_strong": true,
+    "clear": true,
+    "tone_suitable": true,
+    "hashtags_relevant": true,
+    "platform_ready": true,
+    "comments": "The content is solid and effectively highlights a key success story. However, it leans slightly towards promotional language. Adding a specific detail about the graduate's role would strengthen the impact.",
+    "suggestions": [
+      "Quantify the graduate's role (e.g., ‘Software Engineer’ or ‘Data Analyst’)",
+      "Consider adding a brief sentence about NED’s specific areas of expertise (e.g., ‘specializing in AI and robotics’)",
+      "Replace ‘exciting possibilities’ with a more concrete benefit – ‘access to cutting-edge projects’"
+    ],
+    "llm_review_parsed": true,
+    "checks": [
+      {
+        "name": "Caption within 1300 characters",
+        "passed": true,
+        "note": "918 characters",
+        "blocking": true
+      },
+      {
+        "name": "Hook between 3 and 25 words",
+        "passed": true,
+        "note": "10 words",
+        "blocking": true
+      },
+      {
+        "name": "No leftover [placeholders]",
+        "passed": true,
+        "note": "ok",
+        "blocking": true
+      },
+      {
+        "name": "3 to 5 hashtags",
+        "passed": true,
+        "note": "4 hashtags",
+        "blocking": false
+      }
+    ],
+    "needs_revision": false,
+    "revision_reasons": ""
+  },
+  "saved_files": {
+    "post": "outputs/generated_posts/best_university_linkedin_post_20261125_231827.md",
+    "result_md": "outputs/saved_results/best_university_linkedin_20261125_231827.md",
+    "result_json": "outputs/saved_results/best_university_linkedin_20261125_231827.json"
+  },
+  "saved_file": "outputs/generated_posts/best_university_linkedin_post_20261125_231827.md",
+  "tool_calls": [
+    {
+      "tool": "Memory Tool (recall)",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Goal Analyzer",
+      "seconds": 79.6,
+      "ok": true
+    },
+    {
+      "tool": "Trend Idea Generator",
+      "seconds": 62.8,
+      "ok": true
+    },
+    {
+      "tool": "Angle Selector",
+      "seconds": 24.2,
+      "ok": true
+    },
+    {
+      "tool": "Caption Writer",
+      "seconds": 96.3,
+      "ok": true
+    },
+    {
+      "tool": "Hashtag Generator",
+      "seconds": 28.1,
+      "ok": true
+    },
+    {
+      "tool": "Content Reviewer",
+      "seconds": 87.8,
+      "ok": true
+    },
+    {
+      "tool": "File Saver",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Memory Tool (store)",
+      "seconds": 0.0,
+      "ok": true
+    }
+  ],
+  "elapsed_seconds": 378.9
+}

@@ -1,0 +1,232 @@
+{
+  "topic": "YOLOv8 helmet detection project",
+  "platform": "LinkedIn",
+  "tone": "Professional but exciting",
+  "output_type": "Post + Reel script",
+  "facts": "Dataset of 152 images, 3 classes (helmet, no-helmet, person). Test set of 16 images. mAP@0.5 of 0.735 on the test set.",
+  "model": "gemma3:4b",
+  "timestamp": "2026-11-26T18:44:50",
+  "plan": [
+    "Understand the topic, audience and goal",
+    "Recall previous work from memory",
+    "Generate 5 content angles for LinkedIn",
+    "Select the best angle",
+    "Write the caption and hook",
+    "Generate hashtags",
+    "Write a short video script",
+    "Generate a title and thumbnail text",
+    "Review the output and improve it if needed",
+    "Save the final result to a file",
+    "Update memory"
+  ],
+  "audience": "Computer vision researchers and students",
+  "goal": "To highlight the progress and results of a YOLOv8 helmet detection project.",
+  "key_points": [
+    "We’ve developed a YOLOv8 model for detecting helmets in images.",
+    "The model was trained on a dataset of 152 images with three classes: helmet, no-helmet, and person.",
+    "On the test set of 16 images, the model achieved a mean Average Precision (mAP@0.5) of 0.735."
+  ],
+  "angles": [
+    {
+      "title": "Dataset Deep Dive",
+      "description": "We achieved a mAP@0.5 of 0.735 on our YOLOv8 helmet detection project using a dataset of 152 images."
+    },
+    {
+      "title": "Test Set Reveal",
+      "description": "Our 16 image test set demonstrated a mAP@0.5 of 0.735, highlighting the model’s performance."
+    },
+    {
+      "title": "Class Imbalance Insights",
+      "description": "The dataset of 152 images, with 3 classes, presented unique challenges for the helmet detection model."
+    },
+    {
+      "title": "Model Optimization Focus",
+      "description": "We optimized the YOLOv8 model to achieve a mAP@0.5 of 0.735 on the 16 image test set."
+    },
+    {
+      "title": "Training Data Exploration",
+      "description": "Using a dataset of 152 images, we trained the YOLOv8 model to detect helmets and other objects."
+    }
+  ],
+  "content_idea": {
+    "title": "Class Imbalance Insights",
+    "description": "The dataset of 152 images, with 3 classes, presented unique challenges for the helmet detection model."
+  },
+  "hook": "Class imbalance revealed surprising challenges in helmet detection.",
+  "caption": "Class imbalance revealed surprising challenges in helmet detection.\n\nWe’ve developed a YOLOv8 model for detecting helmets in images.\n\nThe project presented unique hurdles. The dataset of 152 images, with three classes – helmet, no-helmet, and person – presented significant challenges.\n\nOn the test set of 16 images, the model achieved a mean Average Precision (mAP@0.5) of 0.735.\n\nThis result highlights the importance of considering class imbalance when training computer vision models.\n\nIf you have ever worked with datasets where one class is significantly less represented than others, you know how critical it is to address this imbalance.\n\nIt’s a reminder that the performance of a model is only as good as the data it’s trained on.\n\nWhat strategies have you found most effective for mitigating the impact of class imbalance?",
+  "hashtags": [
+    "#YOLOv8",
+    "#HelmetDetection",
+    "#ComputerVision",
+    "#DeepLearning"
+  ],
+  "reel_script": "HOOK: “We tackled a challenging computer vision project.”\n\nSCENE 1 (0-5s)\nVisual: Close-up shot of a computer screen displaying a YOLOv8 model interface.\nVoiceover: “Our team developed a helmet detection model using YOLOv8.”\n\nSCENE 2 (5-15s)\nVisual: Graphic displaying the dataset: 152 images, with three classes – helmet, no-helmet, and person.\nVoiceover: “The dataset contained 152 images, categorized into three classes: helmet, no-helmet, and person.”\n\nSCENE 3 (15-25s)\nVisual: A heatmap visualization highlighting the areas of interest for helmet detection in a sample image.\nVoiceover: “We encountered a significant class imbalance. The test set of 16 images presented unique challenges.”\n\nSCENE 4 (25-35s)\nVisual: Screen showing the mAP@0.5 score: 0.735.\nVoiceover: “The model achieved a mean Average Precision (mAP) of 0.735 on the test set.”\n\nSCENE 5 (35-45s)\nVisual: A person looking thoughtfully at a computer screen.\nVoiceover: “This project highlighted the importance of addressing class imbalance when training models. We’re continuing to refine our approach. Connect with us to discuss computer vision.”",
+  "script_words": 79,
+  "script_word_limit": 117,
+  "script_seconds": 45,
+  "title": "YOLOv8: Tackling Helmet Detection with Class Imbalance",
+  "thumbnail_text": "Dataset Insights - mAP 0.735",
+  "revised": false,
+  "revised_parts": [],
+  "review": {
+    "hook_strong": true,
+    "clear": true,
+    "tone_suitable": true,
+    "hashtags_relevant": true,
+    "platform_ready": true,
+    "comments": "The caption and video script are well-structured and clearly explain the project's findings. However, the video could benefit from a more engaging visual element beyond the screen recordings.",
+    "suggestions": [
+      "Consider adding a brief explanation of what mAP@0.5 represents for a broader audience.",
+      "Explore adding a visual element that demonstrates the class imbalance more clearly (e.g., a stacked bar chart).",
+      "The final scene is cut off; complete the visual with a relevant image or graphic."
+    ],
+    "llm_review_parsed": true,
+    "checks": [
+      {
+        "name": "Caption within 1300 characters",
+        "passed": true,
+        "note": "832 characters",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "Hook between 3 and 25 words",
+        "passed": true,
+        "note": "8 words",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "3 to 5 hashtags",
+        "passed": true,
+        "note": "4 hashtags",
+        "blocking": false,
+        "field": "caption"
+      },
+      {
+        "name": "Voiceover fits 45 seconds",
+        "passed": true,
+        "note": "79 spoken words (limit 117)",
+        "blocking": false,
+        "field": "script"
+      },
+      {
+        "name": "Script has 4 to 5 scenes",
+        "passed": true,
+        "note": "5 scenes",
+        "blocking": true,
+        "field": "script"
+      },
+      {
+        "name": "No [placeholders] in the caption",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "Numbers and metrics match the facts (caption)",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "No [placeholders] in the script",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "script"
+      },
+      {
+        "name": "Numbers and metrics match the facts (script)",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "script"
+      },
+      {
+        "name": "No [placeholders] in the title",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "title"
+      },
+      {
+        "name": "Numbers and metrics match the facts (title)",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "title"
+      }
+    ],
+    "failing": {},
+    "needs_revision": false,
+    "revision_reasons": ""
+  },
+  "saved_files": {
+    "post": "outputs/generated_posts/yolov8_helmet_detection_project_linkedin_post_20261126_185305.md",
+    "script": "outputs/generated_scripts/yolov8_helmet_detection_project_linkedin_script_20261126_185305.md",
+    "result_md": "outputs/saved_results/yolov8_helmet_detection_project_linkedin_20261126_185305.md",
+    "result_json": "outputs/saved_results/yolov8_helmet_detection_project_linkedin_20261126_185305.json"
+  },
+  "saved_file": "outputs/generated_posts/yolov8_helmet_detection_project_linkedin_post_20261126_185305.md",
+  "tool_calls": [
+    {
+      "tool": "Memory Tool (recall)",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Goal Analyzer",
+      "seconds": 62.7,
+      "ok": true
+    },
+    {
+      "tool": "Trend Idea Generator",
+      "seconds": 51.4,
+      "ok": true
+    },
+    {
+      "tool": "Angle Selector",
+      "seconds": 16.5,
+      "ok": true
+    },
+    {
+      "tool": "Caption Writer",
+      "seconds": 287.2,
+      "ok": true
+    },
+    {
+      "tool": "Hashtag Generator",
+      "seconds": 16.2,
+      "ok": true
+    },
+    {
+      "tool": "Reel Script Generator",
+      "seconds": 93.0,
+      "ok": true
+    },
+    {
+      "tool": "Title and Thumbnail Generator",
+      "seconds": 23.0,
+      "ok": true
+    },
+    {
+      "tool": "Content Reviewer",
+      "seconds": 75.9,
+      "ok": true
+    },
+    {
+      "tool": "File Saver",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Memory Tool (store)",
+      "seconds": 0.0,
+      "ok": true
+    }
+  ],
+  "elapsed_seconds": 626.0
+}

@@ -1,0 +1,171 @@
+{
+  "topic": "YOLOv8 helmet detection",
+  "platform": "LinkedIn",
+  "tone": "Professional",
+  "output_type": "Post",
+  "facts": "Dataset of 152 images, 3 classes (helmet, no-helmet, person). Test set of 16 images. mAP@0.5 of 0.735 on the test set.",
+  "model": "gemma3:4b",
+  "timestamp": "2026-11-26T04:58:38",
+  "plan": [
+    "Understand the topic, audience and goal",
+    "Recall previous work from memory",
+    "Generate 5 content angles for LinkedIn",
+    "Select the best angle",
+    "Write the caption and hook",
+    "Generate hashtags",
+    "Review the output and improve it if needed",
+    "Save the final result to a file",
+    "Update memory"
+  ],
+  "audience": "Computer vision engineers and researchers",
+  "goal": "Introduce YOLOv8’s helmet detection capabilities and its performance.",
+  "key_points": [
+    "We’ve developed a YOLOv8 model for helmet detection.",
+    "The model was trained on a dataset of 152 images with three classes: helmet, no-helmet, and person.",
+    "On the 16-image test set, the model achieved a mean Average Precision (mAP) of 0.735 at IoU=0.5."
+  ],
+  "angles": [
+    {
+      "title": "Test Set Performance",
+      "description": "We achieved a mAP@0.5 of 0.735 on the test set using YOLOv8 for helmet detection."
+    },
+    {
+      "title": "Dataset Composition",
+      "description": "Our YOLOv8 helmet detection model was trained on a dataset of 152 images with three classes."
+    },
+    {
+      "title": "Small Scale Validation",
+      "description": "The model’s performance was evaluated using a test set of 16 images."
+    },
+    {
+      "title": "Detection Accuracy",
+      "description": "YOLOv8 demonstrates helmet detection capabilities with a mAP@0.5 of 0.735."
+    },
+    {
+      "title": "Model Architecture",
+      "description": "This work utilizes the YOLOv8 architecture for the task of helmet detection."
+    }
+  ],
+  "content_idea": {
+    "title": "Test Set Performance",
+    "description": "We achieved a mAP@0.5 of 0.735 on the test set using YOLOv8 for helmet detection."
+  },
+  "hook": "A 0.735 mAP for helmet detection with YOLOv8 is within reach.",
+  "caption": "A 0.735 mAP for helmet detection with YOLOv8 is within reach.\n\nWe’ve developed a YOLOv8 model specifically for helmet detection.\n\nThe model was trained on a dataset of 152 images. \n\nThis dataset includes three classes: helmet, no-helmet, and person.\n\nOn the 16-image test set, the model achieved a mean Average Precision (mAP) of 0.735 at IoU=0.5.\n\nThis represents a significant step forward in automated safety monitoring.\n\nWe believe this work has potential applications in various domains.\n\nDo you see similar challenges in your research or engineering work?",
+  "hashtags": [
+    "#YOLOv8",
+    "#HelmetDetection",
+    "#ComputerVision",
+    "#SafetyMonitoring"
+  ],
+  "revised": false,
+  "revised_parts": [],
+  "review": {
+    "hook_strong": true,
+    "clear": true,
+    "tone_suitable": true,
+    "hashtags_relevant": true,
+    "platform_ready": true,
+    "comments": "The post is concise and clearly states the key finding. However, adding a brief explanation of what mAP means would improve accessibility for a wider audience. The question at the end is a good engagement tactic.",
+    "suggestions": [
+      "Consider adding a brief definition of mAP (Mean Average Precision) for clarity.",
+      "Highlight the potential impact of this work – e.g., improved safety in construction or automotive applications.",
+      "Include a call to action beyond just asking if others see similar challenges, such as ‘Learn more here’ with a link.”"
+    ],
+    "llm_review_parsed": true,
+    "checks": [
+      {
+        "name": "Caption within 1300 characters",
+        "passed": true,
+        "note": "561 characters",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "Hook between 3 and 25 words",
+        "passed": true,
+        "note": "11 words",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "3 to 5 hashtags",
+        "passed": true,
+        "note": "4 hashtags",
+        "blocking": false,
+        "field": "caption"
+      },
+      {
+        "name": "No [placeholders] in the caption",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "Numbers and metrics match the facts (caption)",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "caption"
+      }
+    ],
+    "failing": {},
+    "needs_revision": false,
+    "revision_reasons": ""
+  },
+  "saved_files": {
+    "post": "outputs/generated_posts/yolov8_helmet_detection_linkedin_post_20261126_050042.md",
+    "result_md": "outputs/saved_results/yolov8_helmet_detection_linkedin_20261126_050042.md",
+    "result_json": "outputs/saved_results/yolov8_helmet_detection_linkedin_20261126_050042.json"
+  },
+  "saved_file": "outputs/generated_posts/yolov8_helmet_detection_linkedin_post_20261126_050042.md",
+  "tool_calls": [
+    {
+      "tool": "Memory Tool (recall)",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Goal Analyzer",
+      "seconds": 62.1,
+      "ok": true
+    },
+    {
+      "tool": "Trend Idea Generator",
+      "seconds": 43.7,
+      "ok": true
+    },
+    {
+      "tool": "Angle Selector",
+      "seconds": 14.4,
+      "ok": true
+    },
+    {
+      "tool": "Caption Writer",
+      "seconds": 55.6,
+      "ok": true
+    },
+    {
+      "tool": "Hashtag Generator",
+      "seconds": 18.2,
+      "ok": true
+    },
+    {
+      "tool": "Content Reviewer",
+      "seconds": 50.2,
+      "ok": true
+    },
+    {
+      "tool": "File Saver",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Memory Tool (store)",
+      "seconds": 0.0,
+      "ok": true
+    }
+  ],
+  "elapsed_seconds": 244.1
+}

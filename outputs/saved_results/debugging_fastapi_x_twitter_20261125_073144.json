@@ -1,0 +1,156 @@
+{
+  "topic": "Debugging FastAPI",
+  "platform": "X / Twitter",
+  "tone": "Funny",
+  "output_type": "Post",
+  "facts": "",
+  "model": "gemma3:4b",
+  "timestamp": "2026-11-25T07:26:35",
+  "plan": [
+    "Understand the topic, audience and goal",
+    "Recall previous work from memory",
+    "Generate 5 content angles for X / Twitter",
+    "Select the best angle",
+    "Write the caption and hook",
+    "Generate hashtags",
+    "Review the output and improve it if needed",
+    "Save the final result to a file",
+    "Update memory"
+  ],
+  "audience": "Python developers and FastAPI users",
+  "goal": "Encourage engagement with debugging tips",
+  "key_points": [
+    "Your FastAPI app is acting weird? Don’t panic.",
+    "It’s probably just a rogue variable or a missing import.",
+    "Start with the basics: print statements and a good debugger."
+  ],
+  "angles": [
+    {
+      "title": "FastAPI Debugging Fails",
+      "description": "Let’s share the most embarrassing times we’ve accidentally broken our API with a simple typo."
+    },
+    {
+      "title": "Myth Busting",
+      "description": "You Don’t Need a Full Debugger for FastAPI - We’ll show you the quick tricks that actually matter."
+    },
+    {
+      "title": "Behind the Scenes",
+      "description": "My FastAPI Debugging Ritual - A step-by-step look at how I track down problems."
+    },
+    {
+      "title": "Before & After",
+      "description": "The Simple FastAPI Debugging Mistake That Cost Me Hours - Share your worst debugging story."
+    },
+    {
+      "title": "FastAPI Debugging Confessions",
+      "description": "Let's talk about the times we stared blankly at the console and just… gave up."
+    }
+  ],
+  "content_idea": {
+    "title": "Myth Busting",
+    "description": "You Don’t Need a Full Debugger for FastAPI - We’ll show you the quick tricks that actually matter."
+  },
+  "hook": "Your FastAPI app acting strange? Don’t freak out.",
+  "caption": "Your FastAPI app is acting weird? Don’t panic. It’s likely a rogue variable or a missing import. Start with print statements and a good debugger – seriously, they’re your best friends. Simple fixes, no need for a full debugger!",
+  "hashtags": [
+    "#FastAPI",
+    "#Debugging"
+  ],
+  "revised": false,
+  "review": {
+    "hook_strong": true,
+    "clear": true,
+    "tone_suitable": true,
+    "hashtags_relevant": true,
+    "platform_ready": true,
+    "comments": "The advice is solid and helpful for FastAPI developers. The phrasing is approachable and avoids overly technical jargon. It’s a good, practical tip.",
+    "suggestions": [
+      "Consider adding a brief emoji to the hook to draw attention.",
+      "Perhaps mention common FastAPI debugging tools briefly (e.g., VS Code debugger).",
+      "Adding a call to action like 'Share your debugging tips!' could boost engagement.'"
+    ],
+    "llm_review_parsed": true,
+    "checks": [
+      {
+        "name": "Caption within 280 characters",
+        "passed": true,
+        "note": "227 characters",
+        "blocking": true
+      },
+      {
+        "name": "Hook between 3 and 25 words",
+        "passed": true,
+        "note": "8 words",
+        "blocking": true
+      },
+      {
+        "name": "No leftover [placeholders]",
+        "passed": true,
+        "note": "ok",
+        "blocking": true
+      },
+      {
+        "name": "1 to 2 hashtags",
+        "passed": true,
+        "note": "2 hashtags",
+        "blocking": false
+      }
+    ],
+    "needs_revision": false,
+    "revision_reasons": ""
+  },
+  "saved_files": {
+    "post": "outputs/generated_posts/debugging_fastapi_x_twitter_post_20261125_073144.md",
+    "result_md": "outputs/saved_results/debugging_fastapi_x_twitter_20261125_073144.md",
+    "result_json": "outputs/saved_results/debugging_fastapi_x_twitter_20261125_073144.json"
+  },
+  "saved_file": "outputs/generated_posts/debugging_fastapi_x_twitter_post_20261125_073144.md",
+  "tool_calls": [
+    {
+      "tool": "Memory Tool (recall)",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Goal Analyzer",
+      "seconds": 87.2,
+      "ok": true
+    },
+    {
+      "tool": "Trend Idea Generator",
+      "seconds": 129.2,
+      "ok": true
+    },
+    {
+      "tool": "Angle Selector",
+      "seconds": 63.8,
+      "ok": true
+    },
+    {
+      "tool": "Caption Writer",
+      "seconds": 113.3,
+      "ok": true
+    },
+    {
+      "tool": "Hashtag Generator",
+      "seconds": 48.7,
+      "ok": true
+    },
+    {
+      "tool": "Content Reviewer",
+      "seconds": 146.1,
+      "ok": true
+    },
+    {
+      "tool": "File Saver",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Memory Tool (store)",
+      "seconds": 0.0,
+      "ok": true
+    }
+  ],
+  "elapsed_seconds": 588.2
+}

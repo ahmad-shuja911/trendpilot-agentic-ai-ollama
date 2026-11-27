@@ -1,0 +1,180 @@
+{
+  "topic": "Final year project",
+  "platform": "LinkedIn",
+  "tone": "Professional",
+  "output_type": "Post",
+  "facts": "",
+  "model": "gemma3:4b",
+  "timestamp": "2026-11-26T14:14:47",
+  "plan": [
+    "Understand the topic, audience and goal",
+    "Recall previous work from memory",
+    "Generate 5 content angles for LinkedIn",
+    "Select the best angle",
+    "Write the caption and hook",
+    "Generate hashtags",
+    "Review the output and improve it if needed",
+    "Save the final result to a file",
+    "Update memory"
+  ],
+  "audience": "Final year engineering students and project supervisors",
+  "goal": "To highlight the challenges and problem-solving involved in a complex final year project.",
+  "key_points": [
+    "We encountered significant difficulties integrating multiple hardware components.",
+    "Careful troubleshooting and redesign were necessary to overcome these technical hurdles.",
+    "The process demanded a collaborative approach and a flexible mindset."
+  ],
+  "angles": [
+    {
+      "title": "Project Scope Creep",
+      "description": "Navigating the inevitable expansion of requirements during the final stages can derail even the most meticulously planned projects."
+    },
+    {
+      "title": "The Silent Struggle of Debugging",
+      "description": "Many students underestimate the sheer volume of time spent isolating and resolving unexpected behavior in complex systems."
+    },
+    {
+      "title": "Collaboration Breakdown",
+      "description": "Effective communication and coordination between team members is often a greater challenge than the technical aspects themselves."
+    },
+    {
+      "title": "The Pressure of Deadlines",
+      "description": "Maintaining momentum and prioritizing tasks when facing multiple, approaching deadlines requires careful time management."
+    },
+    {
+      "title": "Questioning Assumptions",
+      "description": "Regularly challenging the underlying assumptions of your design can prevent significant issues later in the process."
+    }
+  ],
+  "content_idea": {
+    "title": "The Silent Struggle of Debugging",
+    "description": "Many students underestimate the sheer volume of time spent isolating and resolving unexpected behavior in complex systems."
+  },
+  "notice": "No facts were provided, so any example or story in this text was written by the model. Replace it with your real details before posting.",
+  "hook": "The most frustrating part of a project isn't the initial design – it’s the hunt.",
+  "caption": "The most frustrating part of a project isn't the initial design – it’s the hunt.\n\nDebugging often feels like a bottomless pit.\n\nMany students underestimate the sheer volume of time required to isolate and resolve unexpected behavior in complex systems.\n\nWe encountered significant difficulties integrating multiple hardware components. This is a recurring challenge when combining diverse systems.\n\nCareful troubleshooting and redesign were necessary to overcome these technical hurdles. It highlighted the importance of anticipating potential integration issues.\n\nThe process demanded a collaborative approach and a flexible mindset. Shifting priorities and adapting to unforeseen technical limitations is essential.\n\nImagine a scenario where a core component isn’t behaving as expected.\n\nFinding the root cause can take considerably longer than initially anticipated.\n\nSuccessfully navigating these challenges requires patience and a willingness to adapt your strategy.\n\nWhat strategies have you found most effective when facing unexpected behavior in your projects?",
+  "hashtags": [
+    "#FinalYearProject",
+    "#EngineeringStudents",
+    "#Debugging",
+    "#TechChallenges"
+  ],
+  "revised": true,
+  "revised_parts": [
+    "caption"
+  ],
+  "caption_before_revision": "Debugging feels like a bottomless pit.\n\nDebugging often feels like a bottomless pit.\n\nMany students underestimate the sheer volume of time required to isolate and resolve unexpected behavior in complex systems.\n\nWe encountered significant difficulties integrating multiple hardware components – a common challenge in final year projects.\n\nCareful troubleshooting and redesign were necessary to overcome these technical hurdles.\n\nThe process demanded a collaborative approach and a flexible mindset.\n\nIt’s easy to get bogged down in the details and lose sight of the bigger picture.\n\nMaintaining a structured approach to problem-solving is crucial.\n\nSuccessfully navigating these challenges requires patience and a willingness to adapt your strategy.\n\nWhat strategies have you found most effective when facing unexpected behavior in your projects?",
+  "review": {
+    "hook_strong": false,
+    "clear": true,
+    "tone_suitable": true,
+    "hashtags_relevant": true,
+    "platform_ready": true,
+    "comments": "The hook is a bit dramatic and doesn't immediately grab the reader. The content is clear but repetitive, and could benefit from a more specific example or a slightly more engaging call to action.",
+    "suggestions": [
+      "Replace the hook with a more concrete observation about debugging, such as ‘Unexpected errors are a constant frustration for developers.’",
+      "Add a brief anecdote about a specific error you encountered to illustrate the challenge.",
+      "Instead of asking a general question, ask for specific debugging techniques – e.g., ‘What tools do you use to quickly identify the root cause of a bug?’"
+    ],
+    "llm_review_parsed": true,
+    "checks": [
+      {
+        "name": "Caption within 1300 characters",
+        "passed": true,
+        "note": "1068 characters",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "Hook between 3 and 25 words",
+        "passed": true,
+        "note": "15 words",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "3 to 5 hashtags",
+        "passed": true,
+        "note": "4 hashtags",
+        "blocking": false,
+        "field": "caption"
+      },
+      {
+        "name": "No [placeholders] in the caption",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "Numbers and metrics match the facts (caption)",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "caption"
+      }
+    ],
+    "failing": {},
+    "needs_revision": false,
+    "revision_reasons": "the hook is not strong or specific enough"
+  },
+  "saved_files": {
+    "post": "outputs/generated_posts/final_year_project_linkedin_post_20261126_141814.md",
+    "result_md": "outputs/saved_results/final_year_project_linkedin_20261126_141814.md",
+    "result_json": "outputs/saved_results/final_year_project_linkedin_20261126_141814.json"
+  },
+  "saved_file": "outputs/generated_posts/final_year_project_linkedin_post_20261126_141814.md",
+  "tool_calls": [
+    {
+      "tool": "Memory Tool (recall)",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Goal Analyzer",
+      "seconds": 53.0,
+      "ok": true
+    },
+    {
+      "tool": "Trend Idea Generator",
+      "seconds": 41.8,
+      "ok": true
+    },
+    {
+      "tool": "Angle Selector",
+      "seconds": 13.9,
+      "ok": true
+    },
+    {
+      "tool": "Caption Writer",
+      "seconds": 61.1,
+      "ok": true
+    },
+    {
+      "tool": "Hashtag Generator",
+      "seconds": 15.9,
+      "ok": true
+    },
+    {
+      "tool": "Content Reviewer",
+      "seconds": 60.4,
+      "ok": true
+    },
+    {
+      "tool": "Caption Writer (revision)",
+      "seconds": 69.7,
+      "ok": true
+    },
+    {
+      "tool": "File Saver",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Memory Tool (store)",
+      "seconds": 0.0,
+      "ok": true
+    }
+  ],
+  "elapsed_seconds": 315.9
+}

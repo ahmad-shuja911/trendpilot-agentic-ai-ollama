@@ -1,0 +1,182 @@
+{
+  "topic": "Debugging FastAPI",
+  "platform": "X / Twitter",
+  "tone": "Funny",
+  "output_type": "Post",
+  "facts": "",
+  "model": "gemma3:4b",
+  "timestamp": "2026-11-26T14:19:40",
+  "plan": [
+    "Understand the topic, audience and goal",
+    "Recall previous work from memory",
+    "Generate 5 content angles for X / Twitter",
+    "Select the best angle",
+    "Write the caption and hook",
+    "Generate hashtags",
+    "Review the output and improve it if needed",
+    "Save the final result to a file",
+    "Update memory"
+  ],
+  "audience": "FastAPI developers",
+  "goal": "Encourage users to embrace debugging as a normal part of the process.",
+  "key_points": [
+    "Your app is glitching? Seriously, take a deep breath.",
+    "It’s okay to stare at the code for a while. Like, a *long* while.",
+    "Sometimes, the problem isn’t the code, it’s you. (Just kidding… mostly.)"
+  ],
+  "angles": [
+    {
+      "title": "Debugging Deep Dive",
+      "description": "Let’s be honest, your FastAPI app *will* do something unexpected at some point."
+    },
+    {
+      "title": "The Infinite Loop of Doubt",
+      "description": "Spend more time staring at the console than you initially planned – it’s a rite of passage."
+    },
+    {
+      "title": "Embrace the Chaos",
+      "description": "A tiny change can suddenly make your entire app act like a toddler."
+    },
+    {
+      "title": "Log Everything",
+      "description": "Seriously, if you didn’t log it, did it even happen?"
+    },
+    {
+      "title": "Debugging is Therapy",
+      "description": "A perfectly working app is just an illusion; debugging is where the real growth happens."
+    }
+  ],
+  "content_idea": {
+    "title": "Debugging Deep Dive",
+    "description": "Let’s be honest, your FastAPI app *will* do something unexpected at some point."
+  },
+  "notice": "No facts were provided, so any example or story in this text was written by the model. Replace it with your real details before posting.",
+  "hook": "Your app is glitching?",
+  "caption": "Your app is glitching? Seriously, take a deep breath. It’s okay to stare at the code for a while. Like, a *long* while. Sometimes, the problem isn’t the code, it’s you. (Just kidding… mostly.)",
+  "hashtags": [
+    "#FastAPI",
+    "#Debugging"
+  ],
+  "revised": true,
+  "revised_parts": [
+    "caption"
+  ],
+  "caption_before_revision": "Your app is glitching? Seriously, take a deep breath. It’s okay to stare at the code for a while. Like, a *long* while. Sometimes, the problem isn’t the code, it’s you. (Just kidding… mostly.)",
+  "review": {
+    "hook_strong": false,
+    "clear": true,
+    "tone_suitable": false,
+    "hashtags_relevant": true,
+    "platform_ready": true,
+    "comments": "The hook is weak and doesn't immediately grab attention. The caption is a bit too self-deprecating and could be more helpful to users experiencing glitches. The 'it's you' line feels out of place.",
+    "suggestions": [
+      "Start with a more direct statement about the glitching issue.",
+      "Offer a quick troubleshooting step or link to support resources.",
+      "Consider a more concise and relatable message."
+    ],
+    "llm_review_parsed": true,
+    "checks": [
+      {
+        "name": "Caption within 280 characters",
+        "passed": true,
+        "note": "192 characters",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "Hook between 3 and 25 words",
+        "passed": true,
+        "note": "4 words",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "1 to 2 hashtags",
+        "passed": true,
+        "note": "2 hashtags",
+        "blocking": false,
+        "field": "caption"
+      },
+      {
+        "name": "No [placeholders] in the caption",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "Numbers and metrics match the facts (caption)",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "caption"
+      }
+    ],
+    "failing": {
+      "caption": [
+        "the tone does not match the requested 'Funny' tone"
+      ]
+    },
+    "needs_revision": true,
+    "revision_reasons": "the hook is not strong or specific enough; the tone does not match the requested 'Funny' tone"
+  },
+  "saved_files": {
+    "post": "outputs/generated_posts/debugging_fastapi_x_twitter_post_20261126_142210.md",
+    "result_md": "outputs/saved_results/debugging_fastapi_x_twitter_20261126_142210.md",
+    "result_json": "outputs/saved_results/debugging_fastapi_x_twitter_20261126_142210.json"
+  },
+  "saved_file": "outputs/generated_posts/debugging_fastapi_x_twitter_post_20261126_142210.md",
+  "tool_calls": [
+    {
+      "tool": "Memory Tool (recall)",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Goal Analyzer",
+      "seconds": 30.1,
+      "ok": true
+    },
+    {
+      "tool": "Trend Idea Generator",
+      "seconds": 42.6,
+      "ok": true
+    },
+    {
+      "tool": "Angle Selector",
+      "seconds": 13.6,
+      "ok": true
+    },
+    {
+      "tool": "Caption Writer",
+      "seconds": 47.9,
+      "ok": true
+    },
+    {
+      "tool": "Hashtag Generator",
+      "seconds": 11.3,
+      "ok": true
+    },
+    {
+      "tool": "Content Reviewer",
+      "seconds": 43.0,
+      "ok": true
+    },
+    {
+      "tool": "Caption Writer (revision)",
+      "seconds": 47.0,
+      "ok": true
+    },
+    {
+      "tool": "File Saver",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Memory Tool (store)",
+      "seconds": 0.0,
+      "ok": true
+    }
+  ],
+  "elapsed_seconds": 235.6
+}

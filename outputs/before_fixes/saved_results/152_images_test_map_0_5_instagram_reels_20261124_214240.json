@@ -1,0 +1,160 @@
+{
+  "topic": "152 images, test mAP@0.5 of 0.735",
+  "platform": "Instagram Reels",
+  "tone": "Professional but exciting",
+  "output_type": "Post",
+  "facts": "",
+  "model": "gemma3:4b",
+  "timestamp": "2026-11-24T21:39:28",
+  "plan": [
+    "Understand the topic, audience and goal",
+    "Recall previous work from memory",
+    "Generate 5 content angles for Instagram Reels",
+    "Select the best angle",
+    "Write the caption and hook",
+    "Generate hashtags",
+    "Review the output and improve it if needed",
+    "Save the final result to a file",
+    "Update memory"
+  ],
+  "audience": "Data scientists and machine learning engineers",
+  "goal": "Generate excitement around a new image recognition model’s performance.",
+  "key_points": [
+    "This model achieved a test mAP@0.5 of 0.735.",
+    "The model was tested using 152 images.",
+    "The results demonstrate strong image recognition capabilities."
+  ],
+  "angles": [
+    {
+      "title": "Image Recognition Revelation",
+      "description": "Showcasing the model’s accuracy with a visually compelling example of correctly identifying an image."
+    },
+    {
+      "title": "The MAP@0.5 Mystery",
+      "description": "Demonstrating how the model achieves a 0.735 mAP@0.5 score through a simplified, intuitive visual."
+    },
+    {
+      "title": "Behind the Numbers",
+      "description": "A quick, animated breakdown of what the 0.735 mAP@0.5 actually *means* for image recognition."
+    },
+    {
+      "title": "Image Recognition Myth Bust",
+      "description": "Addressing a common misconception about image recognition model performance."
+    },
+    {
+      "title": "Before & After",
+      "description": "Model Comparison - Visually illustrating the improved accuracy achieved with the new model compared to a previous method."
+    }
+  ],
+  "content_idea": {
+    "title": "Behind the Numbers",
+    "description": "A quick, animated breakdown of what the 0.735 mAP@0.5 actually *means* for image recognition."
+  },
+  "hook": "0.735: Let’s break down what this means for image recognition. 🚀",
+  "caption": "0.735: Let’s break down what this means for image recognition. 🚀\n\n0.735. Seriously? Let’s unpack this. We tested our model on 152 images and achieved a test mAP@0.5 of 0.735. That’s strong image recognition, folks! 🧐 This means the model is accurately identifying objects in images with a high degree of confidence. Want to understand the technical details? Save this Reel for later! 💾 Share it with a colleague if you’re impressed. 🤝 Let us know your thoughts in the comments! 👇",
+  "hashtags": [
+    "#imageRecognition",
+    "#MachineLearning",
+    "#AI",
+    "#DeepLearning",
+    "#ModelPerformance",
+    "#ComputerVision"
+  ],
+  "revised": false,
+  "review": {
+    "hook_strong": true,
+    "clear": true,
+    "tone_suitable": true,
+    "hashtags_relevant": true,
+    "platform_ready": true,
+    "comments": "The caption is a bit dense with technical jargon. Simplifying the explanation of ‘mAP@0.5’ would improve accessibility for a wider audience. Consider adding a visual element to illustrate the test results.",
+    "suggestions": [
+      "Replace ‘test mAP@0.5’ with a more understandable description, like ‘high accuracy in identifying objects’.",
+      "Add a visual graphic showing the 152 images used in the test.",
+      "Shorten the call to action – ‘Save this Reel’ is sufficient."
+    ],
+    "llm_review_parsed": true,
+    "checks": [
+      {
+        "name": "Caption within 700 characters",
+        "passed": true,
+        "note": "479 characters",
+        "blocking": true
+      },
+      {
+        "name": "Hook between 3 and 25 words",
+        "passed": true,
+        "note": "11 words",
+        "blocking": true
+      },
+      {
+        "name": "No leftover [placeholders]",
+        "passed": true,
+        "note": "ok",
+        "blocking": true
+      },
+      {
+        "name": "6 to 10 hashtags",
+        "passed": true,
+        "note": "6 hashtags",
+        "blocking": false
+      }
+    ],
+    "needs_revision": false,
+    "revision_reasons": ""
+  },
+  "saved_files": {
+    "post": "outputs/generated_posts/152_images_test_map_0_5_instagram_reels_post_20261124_214240.md",
+    "result_md": "outputs/saved_results/152_images_test_map_0_5_instagram_reels_20261124_214240.md",
+    "result_json": "outputs/saved_results/152_images_test_map_0_5_instagram_reels_20261124_214240.json"
+  },
+  "saved_file": "outputs/generated_posts/152_images_test_map_0_5_instagram_reels_post_20261124_214240.md",
+  "tool_calls": [
+    {
+      "tool": "Memory Tool (recall)",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Goal Analyzer",
+      "seconds": 66.7,
+      "ok": true
+    },
+    {
+      "tool": "Trend Idea Generator",
+      "seconds": 61.8,
+      "ok": true
+    },
+    {
+      "tool": "Angle Selector",
+      "seconds": 31.1,
+      "ok": true
+    },
+    {
+      "tool": "Caption Writer",
+      "seconds": 68.9,
+      "ok": true
+    },
+    {
+      "tool": "Hashtag Generator",
+      "seconds": 34.5,
+      "ok": true
+    },
+    {
+      "tool": "Content Reviewer",
+      "seconds": 88.6,
+      "ok": true
+    },
+    {
+      "tool": "File Saver",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Memory Tool (store)",
+      "seconds": 0.0,
+      "ok": true
+    }
+  ],
+  "elapsed_seconds": 351.7
+}

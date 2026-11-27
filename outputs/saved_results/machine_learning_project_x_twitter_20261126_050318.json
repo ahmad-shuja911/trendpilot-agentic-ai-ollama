@@ -1,0 +1,169 @@
+{
+  "topic": "Machine learning project",
+  "platform": "X / Twitter",
+  "tone": "Short and catchy",
+  "output_type": "Post",
+  "facts": "",
+  "model": "gemma3:4b",
+  "timestamp": "2026-11-26T05:02:01",
+  "plan": [
+    "Understand the topic, audience and goal",
+    "Recall previous work from memory",
+    "Generate 5 content angles for X / Twitter",
+    "Select the best angle",
+    "Write the caption and hook",
+    "Generate hashtags",
+    "Review the output and improve it if needed",
+    "Save the final result to a file",
+    "Update memory"
+  ],
+  "audience": "Data scientists and ML engineers",
+  "goal": "Generate curiosity about model monitoring.",
+  "key_points": [
+    "Our ML model is learning… something.",
+    "It’s crucial to watch for changes.",
+    "Keep an eye on your model’s performance."
+  ],
+  "angles": [
+    {
+      "title": "Model Drift Reveal",
+      "description": "We spent weeks fine-tuning, then the data shifted, and our model suddenly started making *weird* predictions."
+    },
+    {
+      "title": "Monitoring Myth Bust",
+      "description": "You think model monitoring is extra work? It’s the difference between a well-behaved model and a total chaos."
+    },
+    {
+      "title": "Behind-the-Scenes Drift",
+      "description": "A quick look at the graphs that showed our model’s confidence plummeting – it wasn't a bug, it was a trend."
+    },
+    {
+      "title": "The Unexpected Error",
+      "description": "We initially blamed the data, but the real problem was a simple, overlooked parameter change."
+    },
+    {
+      "title": "Before & After",
+      "description": "Our model accuracy went from 95% to 60% overnight. Monitoring caught it before it impacted anything."
+    }
+  ],
+  "content_idea": {
+    "title": "Before & After",
+    "description": "Our model accuracy went from 95% to 60% overnight. Monitoring caught it before it impacted anything."
+  },
+  "hook": "Our model suddenly got… confused.",
+  "caption": "Our model suddenly got… confused. It’s learning something, but we caught a performance drop before it mattered. Vigilance is key. Watch your models closely.",
+  "hashtags": [
+    "#MachineLearning",
+    "#AI"
+  ],
+  "revised": false,
+  "revised_parts": [],
+  "review": {
+    "hook_strong": true,
+    "clear": true,
+    "tone_suitable": true,
+    "hashtags_relevant": true,
+    "platform_ready": true,
+    "comments": "The hook is intriguing and immediately grabs attention. However, adding a bit more context about *what* the model was doing would strengthen the post further. It’s a solid start!",
+    "suggestions": [
+      "Consider adding one specific example of the confusion.",
+      "Mention the type of model briefly (e.g., ‘our language model’).",
+      "Add a call to action, like ‘Share your model monitoring tips!’"
+    ],
+    "llm_review_parsed": true,
+    "checks": [
+      {
+        "name": "Caption within 280 characters",
+        "passed": true,
+        "note": "156 characters",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "Hook between 3 and 25 words",
+        "passed": true,
+        "note": "5 words",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "1 to 2 hashtags",
+        "passed": true,
+        "note": "2 hashtags",
+        "blocking": false,
+        "field": "caption"
+      },
+      {
+        "name": "No [placeholders] in the caption",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "caption"
+      },
+      {
+        "name": "Numbers and metrics match the facts (caption)",
+        "passed": true,
+        "note": "ok",
+        "blocking": true,
+        "field": "caption"
+      }
+    ],
+    "failing": {},
+    "needs_revision": false,
+    "revision_reasons": ""
+  },
+  "saved_files": {
+    "post": "outputs/generated_posts/machine_learning_project_x_twitter_post_20261126_050318.md",
+    "result_md": "outputs/saved_results/machine_learning_project_x_twitter_20261126_050318.md",
+    "result_json": "outputs/saved_results/machine_learning_project_x_twitter_20261126_050318.json"
+  },
+  "saved_file": "outputs/generated_posts/machine_learning_project_x_twitter_post_20261126_050318.md",
+  "tool_calls": [
+    {
+      "tool": "Memory Tool (recall)",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Goal Analyzer",
+      "seconds": 23.3,
+      "ok": true
+    },
+    {
+      "tool": "Trend Idea Generator",
+      "seconds": 40.4,
+      "ok": true
+    },
+    {
+      "tool": "Angle Selector",
+      "seconds": 15.4,
+      "ok": true
+    },
+    {
+      "tool": "Caption Writer",
+      "seconds": 29.1,
+      "ok": true
+    },
+    {
+      "tool": "Hashtag Generator",
+      "seconds": 10.5,
+      "ok": true
+    },
+    {
+      "tool": "Content Reviewer",
+      "seconds": 37.9,
+      "ok": true
+    },
+    {
+      "tool": "File Saver",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Memory Tool (store)",
+      "seconds": 0.0,
+      "ok": true
+    }
+  ],
+  "elapsed_seconds": 156.6
+}

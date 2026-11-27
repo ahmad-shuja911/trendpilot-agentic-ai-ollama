@@ -1,0 +1,158 @@
+{
+  "topic": "AI internship experience",
+  "platform": "LinkedIn",
+  "tone": "Motivational",
+  "output_type": "Post",
+  "facts": "",
+  "model": "gemma3:4b",
+  "timestamp": "2026-11-25T00:51:58",
+  "plan": [
+    "Understand the topic, audience and goal",
+    "Recall previous work from memory",
+    "Generate 5 content angles for LinkedIn",
+    "Select the best angle",
+    "Write the caption and hook",
+    "Generate hashtags",
+    "Review the output and improve it if needed",
+    "Save the final result to a file",
+    "Update memory"
+  ],
+  "audience": "Aspiring AI and Computer Vision students",
+  "goal": "Inspire interest in pursuing AI internships.",
+  "key_points": [
+    "The work I’ve been doing on AI internships is incredibly rewarding.",
+    "It’s a chance to learn directly from experienced professionals.",
+    "I’m excited about the potential of AI and believe this experience is a fantastic starting point."
+  ],
+  "angles": [
+    {
+      "title": "The Unexpectedly Slow Iteration",
+      "description": "Share a story about a particular task that took longer than anticipated, highlighting the patience needed in AI development."
+    },
+    {
+      "title": "The Debugging Myth",
+      "description": "Debunk the idea that debugging is always easy, describing a frustrating but ultimately rewarding debugging experience."
+    },
+    {
+      "title": "My First Code Review",
+      "description": "Detail your first experience receiving feedback on your code, focusing on the learning process and how it shaped your approach."
+    },
+    {
+      "title": "The Simplest Insight",
+      "description": "Explain a seemingly small discovery that significantly impacted your understanding of the project."
+    },
+    {
+      "title": "Beyond the Algorithm",
+      "description": "Describe a non-technical aspect of the internship (collaboration, communication, or problem-solving) that proved crucial."
+    }
+  ],
+  "content_idea": {
+    "title": "The Debugging Myth",
+    "description": "Debunk the idea that debugging is always easy, describing a frustrating but ultimately rewarding debugging experience."
+  },
+  "hook": "Debugging isn’t always a simple fix.",
+  "caption": "Debugging isn’t always a simple fix.\n\nI’m spending my AI internship diving into some seriously complex computer vision projects.\n\nIt’s been incredibly rewarding to work alongside experienced professionals, learning firsthand about the challenges and triumphs in this field.\n\nRecently, I tackled a particularly frustrating debugging session. \n\nIt wasn’t a straightforward issue – layers of interconnected code led to a seemingly random error. \n\nHours were spent tracing the flow, meticulously reviewing each step, and testing different approaches. \n\nThere were moments of intense frustration, definitely!\n\nBut the feeling of finally pinpointing the root cause and getting the system running smoothly… that’s a feeling you can’t replicate.\n\n\n\nThis experience is fueling my excitement about the potential of AI. \n\nIt’s a fantastic starting point for anyone interested in pursuing a career in AI and Computer Vision.\n\n\n\nWhat’s been the most rewarding debugging experience you’ve had?",
+  "hashtags": [
+    "#AI",
+    "#ComputerVision",
+    "#Internship",
+    "#MachineLearning"
+  ],
+  "revised": false,
+  "review": {
+    "hook_strong": true,
+    "clear": true,
+    "tone_suitable": true,
+    "hashtags_relevant": true,
+    "platform_ready": true,
+    "comments": "The post effectively conveys the struggle and eventual reward of debugging. Adding a specific detail about the type of error or the system’s function would strengthen the narrative.",
+    "suggestions": [
+      "Consider briefly describing the computer vision project’s goal.",
+      "Quantify the time spent debugging (e.g., ‘over 8 hours’).",
+      "Add a call to action beyond just asking about experiences – encourage people to learn more about computer vision."
+    ],
+    "llm_review_parsed": true,
+    "checks": [
+      {
+        "name": "Caption within 1300 characters",
+        "passed": true,
+        "note": "979 characters",
+        "blocking": true
+      },
+      {
+        "name": "Hook between 3 and 25 words",
+        "passed": true,
+        "note": "6 words",
+        "blocking": true
+      },
+      {
+        "name": "No leftover [placeholders]",
+        "passed": true,
+        "note": "ok",
+        "blocking": true
+      },
+      {
+        "name": "3 to 5 hashtags",
+        "passed": true,
+        "note": "4 hashtags",
+        "blocking": false
+      }
+    ],
+    "needs_revision": false,
+    "revision_reasons": ""
+  },
+  "saved_files": {
+    "post": "outputs/generated_posts/ai_internship_experience_linkedin_post_20261125_005533.md",
+    "result_md": "outputs/saved_results/ai_internship_experience_linkedin_20261125_005533.md",
+    "result_json": "outputs/saved_results/ai_internship_experience_linkedin_20261125_005533.json"
+  },
+  "saved_file": "outputs/generated_posts/ai_internship_experience_linkedin_post_20261125_005533.md",
+  "tool_calls": [
+    {
+      "tool": "Memory Tool (recall)",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Goal Analyzer",
+      "seconds": 51.1,
+      "ok": true
+    },
+    {
+      "tool": "Trend Idea Generator",
+      "seconds": 65.3,
+      "ok": true
+    },
+    {
+      "tool": "Angle Selector",
+      "seconds": 36.0,
+      "ok": true
+    },
+    {
+      "tool": "Caption Writer",
+      "seconds": 91.3,
+      "ok": true
+    },
+    {
+      "tool": "Hashtag Generator",
+      "seconds": 33.2,
+      "ok": true
+    },
+    {
+      "tool": "Content Reviewer",
+      "seconds": 90.5,
+      "ok": true
+    },
+    {
+      "tool": "File Saver",
+      "seconds": 0.0,
+      "ok": true
+    },
+    {
+      "tool": "Memory Tool (store)",
+      "seconds": 0.0,
+      "ok": true
+    }
+  ],
+  "elapsed_seconds": 367.5
+}
